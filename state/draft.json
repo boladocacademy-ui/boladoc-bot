@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-11-28-0001",
-  "createdAt": "2026-11-28T00:02:22.320Z",
+  "draftId": "2026-11-29-2229",
+  "createdAt": "2026-11-28T22:31:50.080Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43098478",
-      "title": "Single-Dose Amoxicillin Challenge for Suspected Serum Sickness-Like Reactions.",
-      "titleUz": "Amoksitsillinning bir martalik sinamasi zardob reaksiyasida 97% holatda xavfsiz chiqdi",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115422",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
-      "pubDate": "2026-11-26",
-      "caption": "🩺 <b>Amoksitsillinning bir martalik sinamasi zardob reaksiyasida 97% holatda xavfsiz chiqdi</b>\n\nPenitsillinga zardob kasalligiga oʻxshash reaksiya (serum sickness-like reaction, SSLR) bergan bolalarda allergenni aniqlash zarur.\n\n💉 Bir doza amoksitsillin berilgan 62 nafar bolaning hech birida darhol nojoʻya reaksiya kuzatilmadi.\n⏳ Kuzatilgan bolalardan faqat 2 tasida (3%) kechikkan alomatlar rivojlandi, qolgan 97% bolada asorat boʻlmadi.\n📋 SSLR shubhasi boʻlgan bolalarda bir martalik amoksitsillin provokatsiyasi dastlabki bosqichda oʻzini oqladi.\n\n💡 <b>Amaliyotga:</b> Bir martalik amoksitsillin sinamasi protokolini qoʻllash mumkin, lekin ota-onalarni kechikkan reaksiyalar haqida ogohlantirish shart.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 26-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115422\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICRWsKGfePihTQvmX9ZXShZ6_2dANnAALzJ2sbs8hQSIxg7JJu7rR_AQADAgADeQADPQQ",
-      "adminMessageId": 581
+      "key": "pmid:43102633",
+      "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis.",
+      "titleUz": "Autizmda probiotiklar xulq-atvorni yaxshilaydimi? Meta-tahlil natijalari",
+      "link": "https://doi.org/10.1007/s00431-026-07672-1",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-11-27",
+      "caption": "🩺 <b>Autizmda probiotiklar xulq-atvorni yaxshilaydimi? Meta-tahlil natijalari</b>\n\nAutizm spektri buzilishi boʻlgan bolalarga probiotik tayinlash amaliyotida ularning real samarasi bahsli boʻlib qolmoqda.\n\n📉 Probiotiklar autizm spektri buzilishi (ASD) boʻlgan bolalarda xulq-atvorni yaxshilamadi (Hedgesʼ g = -0.172; P=0.07).\n🧪 11 ta randomizatsiyalangan klinik sinov (n=756) tahlilida oshqozon-ichak alomatlariga taʼsir beqaror boʻlib chiqdi.\n🛡️ Nojoʻya hodisalar xavfi platsebo guruhidan farq qilmadi (RD = 0.002; P=0.79), preparat qisqa muddatda xavfsiz.\n\n💡 <b>Amaliyotga:</b> ASD boʻlgan bolalarda xulq-atvorni yaxshilash uchun probiotiklardan rutin foydalanish tavsiya etilmaydi, chunki samara statistik ishonchli emas (P=0.07).\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 27-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07672-1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICSWsLVdycX9sVcUfMwjJkyEs51k6bAALBKWsbs8hYSLWl_rkxXMY5AQADAgADeQADPQQ",
+      "adminMessageId": 585
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43098477",
-      "title": "Familial Liability for Neurodevelopmental Disorders in Non-Syndromic Craniosynostosis.",
-      "titleUz": "Sindromal boʻlmagan kraniosinostozda neyrorivojlanish buzilishlari oilaviy xarakterga ega",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115416",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
-      "pubDate": "2026-11-26",
-      "caption": "🩺 <b>Sindromal boʻlmagan kraniosinostozda neyrorivojlanish buzilishlari oilaviy xarakterga ega</b>\n\nKraniosinostozdagi neyrorivojlanish orqada qolishi faqat choklar bitishi va mexanik bosim oqibati boʻlmasligi mumkin.\n\n🧠 NSC boʻlgan bolalarning sogʻlom egizak va tugʻishganlarida ham neyrokognitiv muammolar uchrash xavfi yuqori boʻldi.\n📊 Epic Cosmos bazasidan 22 920 juft populyatsiya, 13 594 juft tugʻishgan va 1 249 juft egizaklar tahlilga olindi.\n📈 Motor buzilishlar aOR koʻrsatkichi populyatsiya nazoratida 4.47, tugʻishganlarda 1.96 va egizaklarda 1.40 boʻldi.\n\n💡 <b>Amaliyotga:</b> Sindromal boʻlmagan kraniosinostoz (NSC) boʻlgan bolalarni baholashda oilaviy anamnezni hisobga oling — rivojlanish kogerentligi irsiy omillarga ham bogʻliq.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 26-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115416\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICRmsKGg4lb5FyYRb9SzLiB4_noplSAAL0J2sbs8hQSJIDy-t1MNCbAQADAgADeQADPQQ",
-      "adminMessageId": 582
+      "key": "pmid:43068709",
+      "title": "Child Opportunity Index 3.0 and Health Care Use in Children With Complex Chronic Disease",
+      "titleUz": "Yashash muhiti surunkali xasta bolalarning statsionarda yotish muddatiga taʼsir qiladi",
+      "link": "https://doi.org/10.1542/hpeds.2026-009652",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
+      "pubDate": "2026-11-23",
+      "caption": "🩺 <b>Yashash muhiti surunkali xasta bolalarning statsionarda yotish muddatiga taʼsir qiladi</b>\n\nSurunkali xasta bolalarning shifoxonaga tushish davomiyligiga faqat tashxis emas, balki ular yashaydigan hudud ham taʼsir koʻrsatadi.\n\n🏥 Past COI hududidagi bolalarda shifoxonada yotish muddati uzoqroq boʻldi (14.1 vs 10.0 kun; P=0.007).\n📊 Murakkab surunkali kasalligi boʻlgan 3535 nafar bolaning (C-CD) 2019-2025-yillar oraligʻidagi maʼlumotlari tahlil qilindi.\n👨‍⚕️ Past COI hududida ambulator koʻriklar soni ham yuqoriroq chiqdi (yiliga 30.8 vs 25.7; P=0.02).\n\n💡 <b>Amaliyotga:</b> Surunkali xastaligi bor bolalarga tibbiy yordam koʻrsatishda ularning ijtimoiy-muhit omillarini hisobga olish zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009652\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICSmsLVlVrqMxlhaW2uoeqcP3nTFjSAALEKWsbs8hYSFs91RyCysrcAQADAgADeQADPQQ",
+      "adminMessageId": 586
     }
   ]
 }
