@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-11-29-2229",
-  "createdAt": "2026-11-28T22:31:50.080Z",
+  "draftId": "2026-11-30-2239",
+  "createdAt": "2026-11-29T22:40:57.310Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43102633",
-      "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis.",
-      "titleUz": "Autizmda probiotiklar xulq-atvorni yaxshilaydimi? Meta-tahlil natijalari",
-      "link": "https://doi.org/10.1007/s00431-026-07672-1",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-11-27",
-      "caption": "🩺 <b>Autizmda probiotiklar xulq-atvorni yaxshilaydimi? Meta-tahlil natijalari</b>\n\nAutizm spektri buzilishi boʻlgan bolalarga probiotik tayinlash amaliyotida ularning real samarasi bahsli boʻlib qolmoqda.\n\n📉 Probiotiklar autizm spektri buzilishi (ASD) boʻlgan bolalarda xulq-atvorni yaxshilamadi (Hedgesʼ g = -0.172; P=0.07).\n🧪 11 ta randomizatsiyalangan klinik sinov (n=756) tahlilida oshqozon-ichak alomatlariga taʼsir beqaror boʻlib chiqdi.\n🛡️ Nojoʻya hodisalar xavfi platsebo guruhidan farq qilmadi (RD = 0.002; P=0.79), preparat qisqa muddatda xavfsiz.\n\n💡 <b>Amaliyotga:</b> ASD boʻlgan bolalarda xulq-atvorni yaxshilash uchun probiotiklardan rutin foydalanish tavsiya etilmaydi, chunki samara statistik ishonchli emas (P=0.07).\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 27-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07672-1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICSWsLVdycX9sVcUfMwjJkyEs51k6bAALBKWsbs8hYSLWl_rkxXMY5AQADAgADeQADPQQ",
-      "adminMessageId": 585
+      "key": "pmid:43068796",
+      "title": "Health risk assessment engagement and disclosure of social risks in pediatric primary care",
+      "titleUz": "Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi",
+      "link": "https://doi.org/10.1016/j.acap.2026.103758",
+      "source": "Academic Pediatrics",
+      "sourceFull": "Academic Pediatrics",
+      "pubDate": "2026-11-22",
+      "caption": "🩺 <b>Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi</b>\n\nBemorlarning ijtimoiy muammolarini oʻz vaqtida aniqlash uchun qogʻoz anketalar oʻrniga elektron tizim samaraliroq ishlaydi.\n\n📊 EHR anketasini toʻldirgan 4 530 nafar ota-onaning 37,5% qismi (1 699 kishi) kamida bitta ijtimoiy xavfni bildirdi.\n👥 Tadqiqotda 14 000 nafar pediatrik bemor bilan boʻlgan 30 774 ta uchrashuv tahlil qilinib, umumiy qamrov 32,4% boʻldi.\n⚠️ Sugʻurtasi boʻlmagan (aOR=0,60) hamda davlat sugʻurtasidagi bemorlarda anketani toʻldirish koʻrsatkichi pastroq chiqdi.\n\n💡 <b>Amaliyotga:</b> Elektron skrining ijtimoiy xavflarni koʻrsatadi, lekin eng muhtoj va sugʻurtasiz bemorlar guruhida anketalash koʻrsatkichini oshirish uchun qoʻshimcha choralar kerak.\n\n📚 <b>Manba:</b> Academic Pediatrics · 22-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103758\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICTWsMqd-homvRW76YsZxcC-6fqhWKAALjH2sbjrFpSCd_2bw-yyoFAQADAgADeQADPQQ",
+      "adminMessageId": 589
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43068709",
-      "title": "Child Opportunity Index 3.0 and Health Care Use in Children With Complex Chronic Disease",
-      "titleUz": "Yashash muhiti surunkali xasta bolalarning statsionarda yotish muddatiga taʼsir qiladi",
-      "link": "https://doi.org/10.1542/hpeds.2026-009652",
-      "source": "Hospital Pediatrics",
-      "sourceFull": "Hospital Pediatrics — AAP",
+      "key": "pmid:43068708",
+      "title": "Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report",
+      "titleUz": "Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari",
+      "link": "https://doi.org/10.1542/peds.2026-079383",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
       "pubDate": "2026-11-23",
-      "caption": "🩺 <b>Yashash muhiti surunkali xasta bolalarning statsionarda yotish muddatiga taʼsir qiladi</b>\n\nSurunkali xasta bolalarning shifoxonaga tushish davomiyligiga faqat tashxis emas, balki ular yashaydigan hudud ham taʼsir koʻrsatadi.\n\n🏥 Past COI hududidagi bolalarda shifoxonada yotish muddati uzoqroq boʻldi (14.1 vs 10.0 kun; P=0.007).\n📊 Murakkab surunkali kasalligi boʻlgan 3535 nafar bolaning (C-CD) 2019-2025-yillar oraligʻidagi maʼlumotlari tahlil qilindi.\n👨‍⚕️ Past COI hududida ambulator koʻriklar soni ham yuqoriroq chiqdi (yiliga 30.8 vs 25.7; P=0.02).\n\n💡 <b>Amaliyotga:</b> Surunkali xastaligi bor bolalarga tibbiy yordam koʻrsatishda ularning ijtimoiy-muhit omillarini hisobga olish zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009652\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICSmsLVlVrqMxlhaW2uoeqcP3nTFjSAALEKWsbs8hYSFs91RyCysrcAQADAgADeQADPQQ",
-      "adminMessageId": 586
+      "caption": "🩺 <b>Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari</b>\n\nJIA va gidroksixloroxin bilan davolanayotgan bolalarda koʻrishni saqlab qolish uchun muntazam koʻz skriningi hal qiluvchi ahamiyatga ega.\n\n👁 Gidroksixloroxin (HCQ) dozasi bolalar maʼlumotlari chiqquncha kattalar standartida (&lt;5 mg/kg haqiqiy vaznga) beriladi.\n🔍 Yuvenil idiopatik artrit (juvenile idiopathic arthritis, JIA) boʻlgan bolalarda rejali koʻz tekshiruvi shart.\n🛡 Rejali skriningga amal qilinsa, uveyit va HCQ ga bogʻliq retinal toksiklik xavfi sezilarli kamayadi.\n\n💡 <b>Amaliyotga:</b> Gidroksixloroxin dozasini &lt;5 mg/kg (haqiqiy vaznga) belgilang hamda ota-onalarga koʻrish asoratlarining oldini olishda muntazam skrining oʻrni muhimligini tushuntiring.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-079383\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICTmsMqfnq8J67i33j4Y7St6kUEsxwAALkH2sbjrFpSLZuu_A5UPtRAQADAgADeQADPQQ",
+      "adminMessageId": 590
     }
   ]
 }

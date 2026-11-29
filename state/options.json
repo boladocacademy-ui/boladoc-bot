@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43068796",
+      "title": "Health risk assessment engagement and disclosure of social risks in pediatric primary care",
+      "titleUz": "Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi",
+      "link": "https://doi.org/10.1016/j.acap.2026.103758",
+      "source": "Academic Pediatrics",
+      "sourceFull": "Academic Pediatrics",
+      "pubDate": "2026-11-22",
+      "caption": "🩺 <b>Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi</b>\n\nBemorlarning ijtimoiy muammolarini oʻz vaqtida aniqlash uchun qogʻoz anketalar oʻrniga elektron tizim samaraliroq ishlaydi.\n\n📊 EHR anketasini toʻldirgan 4 530 nafar ota-onaning 37,5% qismi (1 699 kishi) kamida bitta ijtimoiy xavfni bildirdi.\n👥 Tadqiqotda 14 000 nafar pediatrik bemor bilan boʻlgan 30 774 ta uchrashuv tahlil qilinib, umumiy qamrov 32,4% boʻldi.\n⚠️ Sugʻurtasi boʻlmagan (aOR=0,60) hamda davlat sugʻurtasidagi bemorlarda anketani toʻldirish koʻrsatkichi pastroq chiqdi.\n\n💡 <b>Amaliyotga:</b> Elektron skrining ijtimoiy xavflarni koʻrsatadi, lekin eng muhtoj va sugʻurtasiz bemorlar guruhida anketalash koʻrsatkichini oshirish uchun qoʻshimcha choralar kerak.\n\n📚 <b>Manba:</b> Academic Pediatrics · 22-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103758\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICTWsMqd-homvRW76YsZxcC-6fqhWKAALjH2sbjrFpSCd_2bw-yyoFAQADAgADeQADPQQ",
+      "adminMessageId": 589,
+      "draftId": "2026-11-30-2239"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43068708",
+      "title": "Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report",
+      "titleUz": "Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari",
+      "link": "https://doi.org/10.1542/peds.2026-079383",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "pubDate": "2026-11-23",
+      "caption": "🩺 <b>Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari</b>\n\nJIA va gidroksixloroxin bilan davolanayotgan bolalarda koʻrishni saqlab qolish uchun muntazam koʻz skriningi hal qiluvchi ahamiyatga ega.\n\n👁 Gidroksixloroxin (HCQ) dozasi bolalar maʼlumotlari chiqquncha kattalar standartida (&lt;5 mg/kg haqiqiy vaznga) beriladi.\n🔍 Yuvenil idiopatik artrit (juvenile idiopathic arthritis, JIA) boʻlgan bolalarda rejali koʻz tekshiruvi shart.\n🛡 Rejali skriningga amal qilinsa, uveyit va HCQ ga bogʻliq retinal toksiklik xavfi sezilarli kamayadi.\n\n💡 <b>Amaliyotga:</b> Gidroksixloroxin dozasini &lt;5 mg/kg (haqiqiy vaznga) belgilang hamda ota-onalarga koʻrish asoratlarining oldini olishda muntazam skrining oʻrni muhimligini tushuntiring.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-079383\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICTmsMqfnq8J67i33j4Y7St6kUEsxwAALkH2sbjrFpSLZuu_A5UPtRAQADAgADeQADPQQ",
+      "adminMessageId": 590,
+      "draftId": "2026-11-30-2239"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:43102633",
       "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis.",
       "titleUz": "Autizmda probiotiklar xulq-atvorni yaxshilaydimi? Meta-tahlil natijalari",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAIBumrjtWbi05UTm-yKT7Sa7oU9CbEwAAKJIWsb5NcgS83w25uXkgVMAQADAgADeQADPQQ",
       "adminMessageId": 442,
       "draftId": "2026-10-30-2106"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:42928391",
-      "title": "Systematic STI screening in unaccompanied migrant minors: a 6-year experience with urine-based NAAT",
-      "titleUz": "Migrant oʻsmirlarda siydik NAAT skriningi serologiya aniqlamagan JYYI larni topdi",
-      "link": "https://doi.org/10.1007/s00431-026-07549-3",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-10-26",
-      "caption": "🩺 <b>Migrant oʻsmirlarda siydik NAAT skriningi serologiya aniqlamagan JYYI larni topdi</b>\n\nHamrohsiz migrant oʻsmirlarda jinsiy yoʻl bilan yuqadigan infeksiyalar koʻpincha simptomsiz kechadi va oddiy serologiyada koʻrinmaydi.\n\n🔬 Siydik NAAT testi serologik tahlil oʻtkazib yuborgan 6 ta (3.7%) simptomsiz JYYI holatini aniqladi.\n📊 Madridda 226 nafar hamrohsiz migrant oʻsmirda (99.6% oʻgʻil bola) serologik va siydik NAAT skriningi oʻtkazildi.\n⚠️ Simptomsiz JYYI aniqlangan 8 nafar bemordan 3 nafari keyingi kuzatuv jarayonida yoʻqotildi.\n\n💡 <b>Amaliyotga:</b> JYYI skriningida faqat serologiya bilan cheklanmay siydik NAAT testini qoʻllash lozim, lekin test bilan birga bemorlarni davolashga yoʻnaltirish tizimini ham kuchaytirish zarur.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 26-oktabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07549-3\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBs2rhDE-6akTFiCKI4orBkof_IyHAAALuJmsboNUIS2IW_7URzECZAQADAgADeQADPQQ",
-      "adminMessageId": 435,
-      "draftId": "2026-10-28-2040"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:42918493",
-      "title": "Exercise Capacity, Muscle Mass, and Quality of Life in Pediatric Patients with Fontan Circulation",
-      "titleUz": "Fontan sirkulatsiyali bolalarda mushak massasi hayot sifatiga bevosita taʼsir qiladi",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115379",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
-      "pubDate": "2026-10-23",
-      "caption": "🩺 <b>Fontan sirkulatsiyali bolalarda mushak massasi hayot sifatiga bevosita taʼsir qiladi</b>\n\nFontan operatsiyasidan keyin bolalar hayot sifatini yaxshilashda kislorod isteʼmolidan koʻra mushak massasi koʻproq rol oʻynaydi.\n\n🏋️ Skelet mushak massasi indeksi (ALMI) PedsQL hayot sifati koʻrsatkichi bilan toʻgʻridan-toʻgʻri bogʻliq boʻldi (ρ=0.28).\n📊 Fontan operatsiyasini oʻtkazgan 8-19 yoshli 135 nafar bolada oʻrtacha ALMI z-koʻrsatkichi -0.84 ni tashkil etdi.\n🫀 Tana vazniga moslashtirilgan eng yuqori kislorod isteʼmoli (peak VO2) va hayot sifati oʻrtasida bogʻliqlik chiqmadi.\n\n💡 <b>Amaliyotga:</b> Fontan sirkulatsiyasiga ega bolalarda hayot sifatini oshirish uchun nafaqat kardio mashqlar, balki skelet mushak massasini koʻpaytirishga ham eʼtibor qaratish kerak.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 23-oktabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115379\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBtGrhDGSs2mUbjlhUD4OCoDyQkSoOAALwJmsboNUIS3_Z2E2j0FwAAQEAAwIAA3kAAz0E",
-      "adminMessageId": 436,
-      "draftId": "2026-10-28-2040"
     }
   ]
 }
