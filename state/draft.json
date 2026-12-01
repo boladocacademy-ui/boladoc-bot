@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-11-30-2239",
-  "createdAt": "2026-11-29T22:40:57.310Z",
+  "draftId": "2026-12-01-0647",
+  "createdAt": "2026-12-01T06:48:40.445Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43068796",
-      "title": "Health risk assessment engagement and disclosure of social risks in pediatric primary care",
-      "titleUz": "Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103758",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-11-22",
-      "caption": "🩺 <b>Pediatriyada elektron skrining: 32,4% ota-ona qatnashdi va ularning 37,5% ijtimoiy xavfni bildirdi</b>\n\nBemorlarning ijtimoiy muammolarini oʻz vaqtida aniqlash uchun qogʻoz anketalar oʻrniga elektron tizim samaraliroq ishlaydi.\n\n📊 EHR anketasini toʻldirgan 4 530 nafar ota-onaning 37,5% qismi (1 699 kishi) kamida bitta ijtimoiy xavfni bildirdi.\n👥 Tadqiqotda 14 000 nafar pediatrik bemor bilan boʻlgan 30 774 ta uchrashuv tahlil qilinib, umumiy qamrov 32,4% boʻldi.\n⚠️ Sugʻurtasi boʻlmagan (aOR=0,60) hamda davlat sugʻurtasidagi bemorlarda anketani toʻldirish koʻrsatkichi pastroq chiqdi.\n\n💡 <b>Amaliyotga:</b> Elektron skrining ijtimoiy xavflarni koʻrsatadi, lekin eng muhtoj va sugʻurtasiz bemorlar guruhida anketalash koʻrsatkichini oshirish uchun qoʻshimcha choralar kerak.\n\n📚 <b>Manba:</b> Academic Pediatrics · 22-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103758\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICTWsMqd-homvRW76YsZxcC-6fqhWKAALjH2sbjrFpSCd_2bw-yyoFAQADAgADeQADPQQ",
-      "adminMessageId": 589
+      "key": "pmid:43108290",
+      "title": "Safety profile of risperidone for delirium in critically ill children: a single-center retrospective study",
+      "titleUz": "Jadal terapiyadagi bolalarda past dozali risperidon xavfsizligi tasdiqlandi",
+      "link": "https://doi.org/10.1007/s00431-026-07676-x",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-11-30",
+      "caption": "🩺 <b>Jadal terapiyadagi bolalarda past dozali risperidon xavfsizligi tasdiqlandi</b>\n\nPediatrik reanimatsiyada deliriyga qarshi neyroleptik tayinlashda QTc uzayishi va aʼzolar toksikligi asosiy xavf hisoblanadi.\n\n🫀 Past dozali risperidon olganlarda QTc oraligʻida sezilarli oʻzgarish boʻlmadi (median ΔQTc +3.0 ms, p=0.976).\n📊 Tadqiqot reanimatsiyada boʻlgan 352 nafar bemor bolani (35.8% yoshi 1 yoshgacha boʻlgan goʻdaklar) qamrab oldi.\n🧪 Jigar, buyrak, elektrolit va glyukoza koʻrsatkichlarida klinik ahamiyatga ega toksiklik kuzatilmadi.\n\n💡 <b>Amaliyotga:</b> Tizimli protokol doirasida past dozali risperidonni hatto 1 yoshgacha boʻlgan goʻdaklarda ham aʼzolar toksikligisiz va QTc ni uzaytirmasdan qoʻllash mumkin.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 30-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07676-x\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICUWsObboC0lfA-6bLG-nmfGYtcro-AAJkIWsbQ-R4SIw8k6874CGdAQADAgADeQADPQQ",
+      "adminMessageId": 593
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43068708",
-      "title": "Ocular Screening in Children With Juvenile Idiopathic Arthritis or Treated With Hydroxychloroquine: Clinical Report",
-      "titleUz": "Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari",
-      "link": "https://doi.org/10.1542/peds.2026-079383",
+      "key": "publications.aap.org/pediatrics/article/158/supplement 3/s8/211532/pediatric-clinician-adherence-to-peanut-allergy",
+      "title": "Pediatric Clinician Adherence to Peanut Allergy Prevention Guidelines: A Randomized Trial",
+      "titleUz": "Yer-yongʻoq allergiyasi profilaktikasi: EHR yordamchilari shifokorlar amaliyotini yaxshiladi",
+      "link": "https://publications.aap.org/pediatrics/article/158/Supplement%203/S8/211532/Pediatric-Clinician-Adherence-to-Peanut-Allergy",
       "source": "AAP",
       "sourceFull": "American Academy of Pediatrics — Pediatrics",
-      "pubDate": "2026-11-23",
-      "caption": "🩺 <b>Yuvenil artrit va gidroksixloroxin oladigan bolalarda koʻz skriningi tavsiyalari</b>\n\nJIA va gidroksixloroxin bilan davolanayotgan bolalarda koʻrishni saqlab qolish uchun muntazam koʻz skriningi hal qiluvchi ahamiyatga ega.\n\n👁 Gidroksixloroxin (HCQ) dozasi bolalar maʼlumotlari chiqquncha kattalar standartida (&lt;5 mg/kg haqiqiy vaznga) beriladi.\n🔍 Yuvenil idiopatik artrit (juvenile idiopathic arthritis, JIA) boʻlgan bolalarda rejali koʻz tekshiruvi shart.\n🛡 Rejali skriningga amal qilinsa, uveyit va HCQ ga bogʻliq retinal toksiklik xavfi sezilarli kamayadi.\n\n💡 <b>Amaliyotga:</b> Gidroksixloroxin dozasini &lt;5 mg/kg (haqiqiy vaznga) belgilang hamda ota-onalarga koʻrish asoratlarining oldini olishda muntazam skrining oʻrni muhimligini tushuntiring.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-079383\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICTmsMqfnq8J67i33j4Y7St6kUEsxwAALkH2sbjrFpSLZuu_A5UPtRAQADAgADeQADPQQ",
-      "adminMessageId": 590
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "caption": "🩺 <b>Yer-yongʻoq allergiyasi profilaktikasi: EHR yordamchilari shifokorlar amaliyotini yaxshiladi</b>\n\nErta yer-yongʻoq berish allergiyaning oldini olsada, koʻplab pediatrlar yangilangan koʻrsatmalarga amal qilishga ikkalanishadi.\n\n📊 EHR (elektron tibbiy yozuvlar) tizimidagi yordamchi va taʼlim shifokorlar tavsiyasini 34.7% dan 83.7% ga oshirdi.\n👥 iREACH klaster tadqiqotida 30 ta pediatriya klinikasi va 18 480 nafar chaqaloq qamrab olindi (OR: 14.6).\n🎯 Xavfi past chaqaloqlarga erta berish, yuqori xavflilarga esa sIgE-test va allergolog koʻrigi tavsiya qilindi.\n\n💡 <b>Amaliyotga:</b> Raqamli EHR eslatmalari va taʼlim koʻrsatmalarga rioya qilishni tubdan yaxshilaydi hamda bolalarda yer-yongʻoq allergiyasini kamaytiradi.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://publications.aap.org/pediatrics/article/158/Supplement%203/S8/211532/Pediatric-Clinician-Adherence-to-Peanut-Allergy\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICUmsObcgyJiiu0yAHdynh2NN9AuNEAAJlIWsbQ-R4SPIYlVyBpWEmAQADAgADeQADPQQ",
+      "adminMessageId": 594
     }
   ]
 }
