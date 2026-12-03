@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-02-1350",
-  "createdAt": "2026-12-02T13:53:53.464Z",
+  "draftId": "2026-12-03-1807",
+  "createdAt": "2026-12-03T18:08:29.792Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43119234",
-      "title": "Family History of Thrombosis to Predict Venous Thrombosis and Inherited Thrombophilia in Children.",
-      "titleUz": "Bolalarda oilaviy tromboz anamnezi VTE xavfini qanchalik aniq koʻrsatadi?",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115425",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
+      "key": "pmid:42860266",
+      "title": "Congenital Cytomegalovirus Testing Following Pennsylvania Hearing-Targeted Screening Legislation",
+      "titleUz": "Eshitish skriningiga tayanib cCMV ni izlash kasallikning yarmini ham aniqlay olmaydi",
+      "link": "https://doi.org/10.1542/hpeds.2026-009758",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
       "pubDate": "2026-12-01",
-      "caption": "🩺 <b>Bolalarda oilaviy tromboz anamnezi VTE xavfini qanchalik aniq koʻrsatadi?</b>\n\nBolalarda venoz tromboemboliya (venous thromboembolism, VTE) xavfini aniqlashda oilaviy anamnez har doim ham ishonchli mezon boʻlmaydi.\n\n🧬 Markaziy katetersiz bolalarda &lt;50 yoshdagi qarindoshdagi tromboz VTE xavfini oshirdi (OR 3.7; 95% CI 1.3–11.4).\n📊 Prospektiv tadqiqotga 399 nafar bola kiritildi (190 ta tasdiqlangan VTE va 209 ta nazorat guruhi).\n⚠️ Oilaviy anamnez nasliy trombofiliyani aniqlashda past sezgirlik (0.3–0.6) va yuqori spetsifiklik koʻrsatdi.\n\n💡 <b>Amaliyotga:</b> Oilaviy anamnez takroriy VTE va nasliy trombofiliyani aniqlashda yetarsiz, ammo katetersiz VTE boʻlgan bolalar oilasiga profilaktik maslahat berishda foydali.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115425\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICVWsQIuN9JAQnzomz9tkkN22RrigsAAJZJ2sbzWuASBaxoNJdyNshAQADAgADeQADPQQ",
-      "adminMessageId": 597
+      "caption": "🩺 <b>Eshitish skriningiga tayanib cCMV ni izlash kasallikning yarmini ham aniqlay olmaydi</b>\n\nEshitish muammosi boʻlgan chaqaloqlardagina tugʻma sitomegalovirus infeksiyasini (cCMV) izlash infeksiyaning yarmini oʻtkazib yuboradi.\n\n📊 Majburiy qonunchilikdan soʻng eshitish testidan oʻtmagan chaqaloqlarda cCMV testi 36,7% dan 74,0% ga oshdi (P&lt;0.001).\n👶 85 324 chaqaloq tahlil qilingan kohortada umumiy cCMV bilan qamrov darajasi 5,8% dan 10,5% ga yetdi.\n⚠️ Faqat eshitish mezoniga koʻra tekshirilgan chaqaloqlar aniqlangan barcha cCMV holatlarining yarmidan kamini tashkil etdi.\n\n💡 <b>Amaliyotga:</b> Tugʻma sitomegalovirusni oʻz vaqtida aniqlash uchun faqat eshitish skriningiga tayanmay, boshqa klinik alomatlarni ham doimiy baholash zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009758\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICWWsRsBLKw8kW4OOahO9ibMaYq-uaAAJ5JWsbzWuISL496nCnukPiAQADAgADeQADPQQ",
+      "adminMessageId": 601
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43119108",
-      "title": "Spanish Interpreter Use in the Pediatric Emergency Department: Caregiver Experiences.",
-      "titleUz": "Bolalar shoshilinch boʻlimida yuzma-yuz tarjima muloqot va ishonchni oshiradi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103488",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-12-01",
-      "caption": "🩺 <b>Bolalar shoshilinch boʻlimida yuzma-yuz tarjima muloqot va ishonchni oshiradi</b>\n\nTil toʻsigʻi bor ota-onalar bilan muloqot sifati bolaga shoshilinch tibbiy yordam koʻrsatish natijasiga toʻgʻridan-toʻgʻri taʼsir qiladi.\n\n👥 Yuzma-yuz tarjimonlar ota-onalarda axborotni aniq tushunish va muloqotda ishonchni oshirdi.\n📋 Bolalar shoshilinch boʻlimida (pediatric emergency department, PED) 20 nafar ota-ona chuqur suhbatda qatnashdi.\n📱 Telefon orqali tarjima esa ovoz eshitilishini qiyinlashtirib, ota-onalarning savol berishini chekladi.\n\n💡 <b>Amaliyotga:</b> Til toʻsigʻi bor ota-onalar bilan ishlaganda imkon qadar yuzma-yuz tarjimadan foydalanish muloqot aniqligi va shifokorga boʻlgan ishonchni oshiradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103488\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICVmsQIvEPPwO0z7Fj6xEBxYfiJXFrAAJaJ2sbzWuASJA1N42UGa5gAQADAgADeQADPQQ",
-      "adminMessageId": 598
+      "key": "pmid:43123364",
+      "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
+      "titleUz": "IVLdagi chala tugʻilgan chaqaloqlarda kislorodning avtomatik va qoʻlda nazorati",
+      "link": "https://doi.org/10.1007/s00431-026-07698-5",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-12-02",
+      "caption": "🩺 <b>IVLdagi chala tugʻilgan chaqaloqlarda kislorodning avtomatik va qoʻlda nazorati</b>\n\nChala tugʻilgan chaqaloqlarda gipoksiya va giperoksiyaning oldini olish uchun SpO2 darajasini 91-95% oraligʻida ushlab turish juda muhim.\n\n🫁 Avtomatik nazoratda (CliO2) maqsadli SpO2 (91-95%) oraligʻida boʻlish vaqti 75.6%, qoʻlda nazoratda esa 69.5% boʻldi.\n📊 Sunʼiy nafas oldirish apparatidagi (IVL) 24 nafar chala tugʻilgan chaqaloqda 12 soatlik krossover tadqiqot oʻtkazildi.\n📉 Gipoksiya (&lt;91%), giperoksiya (&gt;95%) va ogʻir gipoksiya (&lt;80%) bo mezonlari har ikki guruhda deyarli bir xil kuzatildi.\n\n💡 <b>Amaliyotga:</b> Tizimli sifat nazorati oʻrnatilgan chaqaloqlar reanimatsiyasida avtomatik FiO2 nazorati ishonchli ustunlik koʻrsatmadi (p=0.17). Standartlashtirilgan qoʻlda nazorat ham 70% samara beradi.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 2-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07698-5\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICWmsRsB2km2wp_mLdoheeJs1sGeblAAJ6JWsbzWuISEyaX5XdevIFAQADAgADeQADPQQ",
+      "adminMessageId": 602
     }
   ]
 }

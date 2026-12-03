@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:42860266",
+      "title": "Congenital Cytomegalovirus Testing Following Pennsylvania Hearing-Targeted Screening Legislation",
+      "titleUz": "Eshitish skriningiga tayanib cCMV ni izlash kasallikning yarmini ham aniqlay olmaydi",
+      "link": "https://doi.org/10.1542/hpeds.2026-009758",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
+      "pubDate": "2026-12-01",
+      "caption": "🩺 <b>Eshitish skriningiga tayanib cCMV ni izlash kasallikning yarmini ham aniqlay olmaydi</b>\n\nEshitish muammosi boʻlgan chaqaloqlardagina tugʻma sitomegalovirus infeksiyasini (cCMV) izlash infeksiyaning yarmini oʻtkazib yuboradi.\n\n📊 Majburiy qonunchilikdan soʻng eshitish testidan oʻtmagan chaqaloqlarda cCMV testi 36,7% dan 74,0% ga oshdi (P&lt;0.001).\n👶 85 324 chaqaloq tahlil qilingan kohortada umumiy cCMV bilan qamrov darajasi 5,8% dan 10,5% ga yetdi.\n⚠️ Faqat eshitish mezoniga koʻra tekshirilgan chaqaloqlar aniqlangan barcha cCMV holatlarining yarmidan kamini tashkil etdi.\n\n💡 <b>Amaliyotga:</b> Tugʻma sitomegalovirusni oʻz vaqtida aniqlash uchun faqat eshitish skriningiga tayanmay, boshqa klinik alomatlarni ham doimiy baholash zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009758\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICWWsRsBLKw8kW4OOahO9ibMaYq-uaAAJ5JWsbzWuISL496nCnukPiAQADAgADeQADPQQ",
+      "adminMessageId": 601,
+      "draftId": "2026-12-03-1807"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43123364",
+      "title": "Automated versus enhanced manual control of oxygen in mechanically ventilated preterm neonates in a lower-middle-income country: an open-label, randomized, crossover trial.",
+      "titleUz": "IVLdagi chala tugʻilgan chaqaloqlarda kislorodning avtomatik va qoʻlda nazorati",
+      "link": "https://doi.org/10.1007/s00431-026-07698-5",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-12-02",
+      "caption": "🩺 <b>IVLdagi chala tugʻilgan chaqaloqlarda kislorodning avtomatik va qoʻlda nazorati</b>\n\nChala tugʻilgan chaqaloqlarda gipoksiya va giperoksiyaning oldini olish uchun SpO2 darajasini 91-95% oraligʻida ushlab turish juda muhim.\n\n🫁 Avtomatik nazoratda (CliO2) maqsadli SpO2 (91-95%) oraligʻida boʻlish vaqti 75.6%, qoʻlda nazoratda esa 69.5% boʻldi.\n📊 Sunʼiy nafas oldirish apparatidagi (IVL) 24 nafar chala tugʻilgan chaqaloqda 12 soatlik krossover tadqiqot oʻtkazildi.\n📉 Gipoksiya (&lt;91%), giperoksiya (&gt;95%) va ogʻir gipoksiya (&lt;80%) bo mezonlari har ikki guruhda deyarli bir xil kuzatildi.\n\n💡 <b>Amaliyotga:</b> Tizimli sifat nazorati oʻrnatilgan chaqaloqlar reanimatsiyasida avtomatik FiO2 nazorati ishonchli ustunlik koʻrsatmadi (p=0.17). Standartlashtirilgan qoʻlda nazorat ham 70% samara beradi.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 2-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07698-5\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICWmsRsB2km2wp_mLdoheeJs1sGeblAAJ6JWsbzWuISEyaX5XdevIFAQADAgADeQADPQQ",
+      "adminMessageId": 602,
+      "draftId": "2026-12-03-1807"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:43119234",
       "title": "Family History of Thrombosis to Predict Venous Thrombosis and Inherited Thrombophilia in Children.",
       "titleUz": "Bolalarda oilaviy tromboz anamnezi VTE xavfini qanchalik aniq koʻrsatadi?",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAIBx2rnoRBr82TwG-zixA-624BBIDynAAKQImsbp6RAS2WTyM5HyksJAQADAgADeQADPQQ",
       "adminMessageId": 455,
       "draftId": "2026-11-02-2028"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:42962715",
-      "title": "Validity Evidence for the Competency-Based Leadership Assessment Resource (CLAR) Tool in Assessing Pediatric Fellows.",
-      "titleUz": "Pediatriya ordinatorlarida yetakchilikni baholash uchun CLAR usulining ishonchliligi tasdiqlandi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103486",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-10-30",
-      "caption": "🩺 <b>Pediatriya ordinatorlarida yetakchilikni baholash uchun CLAR usulining ishonchliligi tasdiqlandi</b>\n\nOrdinator va submutaxassislarning yetakchilik koʻnikmalarini baholashda formativ va ishonchli usullar muhim ahamiyatga ega.\n\n📊 CLAR (Competency-based Leadership Assessment Resource) vositasida ichki moslik juda yuqori boʻldi (alfa 0,97).\n👥 AQShning 49 ta rezidentura dasturida 288 nafar oʻqituvchi 266 nafar ordinatorni 2 sikl davomida baholadi.\n📈 CLAR ballari taʼlim yili oʻtishi hamda jamoani boshqarish boʻyicha EPA koʻrsatkichlari bilan ijobiy bogʻlandi.\n\n💡 <b>Amaliyotga:</b> CLAR instrumenti pediatriya ordinatorlarining yetakchilik malakalarini formativ baholashda va ularning professional oʻsishini nazorat qilishda foydalidir.\n\n📚 <b>Manba:</b> Academic Pediatrics · 30-oktabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103486\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBwWrmSDr4QjNT3K82j79pCcN9xzcwAAINHWsbp6Q4SzMdEnRkHZE3AQADAgADeQADPQQ",
-      "adminMessageId": 449,
-      "draftId": "2026-11-01-1956"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:42951275",
-      "title": "Pediatric Advanced Care at Home: Insights From a National Meeting",
-      "titleUz": "Uyda pediatric advanced care (PACH) tizimini rivojlantirish istiqbollari",
-      "link": "https://doi.org/10.1542/hpeds.2026-009789",
-      "source": "Hospital Pediatrics",
-      "sourceFull": "Hospital Pediatrics — AAP",
-      "pubDate": "2026-10-29",
-      "caption": "🩺 <b>Uyda pediatric advanced care (PACH) tizimini rivojlantirish istiqbollari</b>\n\nBolalarga uyda ilgʻor yordam koʻrsatish (pediatric advanced care at home, PACH) hali ham cheklangan darajada qolmoqda.\n\n🏠 Katta yoshli bemorlarda 400 ga yaqin uy statsionari boʻlgani holda, pediatriyada atigi 1 ta PACH dasturi mavjud.\n👥 2025-yil noyabrda 50 dan ortiq mutaxassis PACH tizimini kengaytirish boʻyicha konsensusga erishdi.\n⚙️ Tizim rivojiga moliyaviy qoplash (reimbursement) va texnologiyalar yetishmasligi asosiy toʻsiq boʻlmoqda.\n\n💡 <b>Amaliyotga:</b> Bolalarni uyda davolash statsionar oʻrnini bosishi uchun sugʻurta va texnologik infratuzilmani moslashtirish talab etiladi.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 29-oktabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009789\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBwmrmSFy4aax1NG3Wv8xd5w4RAAELpQACDx1rG6ekOEt3d37M1pBcZAEAAwIAA3kAAz0E",
-      "adminMessageId": 450,
-      "draftId": "2026-11-01-1956"
     }
   ]
 }
