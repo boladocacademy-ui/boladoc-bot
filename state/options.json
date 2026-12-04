@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43131258",
+      "title": "HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs - Penobscot County, Maine, 2023-2026.",
+      "titleUz": "PWID va uysizlar orasida OIV hamda C gepatiti tarqalishi: CDC hisoboti",
+      "link": "https://doi.org/10.15585/mmwr.mm7547a1",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "pubDate": "2026-12-03",
+      "caption": "🩺 <b>PWID va uysizlar orasida OIV hamda C gepatiti tarqalishi: CDC hisoboti</b>\n\nInyeksion giyohvandlar oʻrtasida infeksiyalar tarqalishini jilovlash uchun ijtimoiy va tibbiy omillarni teng koʻrish zarur.\n\n📌 OIV oʻchogʻida aniqlangan bemorlarning 90 foizi uysiz va 92 foizi C gepatiti virusi (HCV) bilan zararlangan boʻlib chiqdi.\n💉 Kurashish uchun OIV ekspress-testlari tarqatildi va uzoq taʼsirli inyeksion PrEP xizmati kengaytirildi.\n⚠️ Stigma, venoz qon tahlili topshirishdagi qiyinchiliklar va kadrlar yetishmovchiligi asosiy toʻsiq boʻlib qolmoqda.\n\n💡 <b>Amaliyotga:</b> OIV va HCV infeksiyalari tarqalganda bemorning epidemiologik hamda ijtimoiy muhitini birgalikda qamrab oluvchi sindemik yondashuv amaliyotda hal qiluvchi ahamiyatga ega.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 3-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7547a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICXWsTSSyUdrmemQpVVWJkLdn8eStIAAITKmsbzd-YSMmkGjEdgRrEAQADAgADeQADPQQ",
+      "adminMessageId": 605,
+      "draftId": "2026-12-05-2313"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43131149",
+      "title": "Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water - California, June-July 2025.",
+      "titleUz": "STEC O157:H7 infeksiyasi avj olishi: 5 nafar boladan 3 tasida HUS rivojlandi",
+      "link": "https://doi.org/10.15585/mmwr.mm7547a2",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "pubDate": "2026-12-03",
+      "caption": "🩺 <b>STEC O157:H7 infeksiyasi avj olishi: 5 nafar boladan 3 tasida HUS rivojlandi</b>\n\nOchiq suv havzalarida choʻmilish bolalarda Shiga toksin ishlab chiqaruvchi E. coli chaqirgan ogʻir HUS ga sabab boʻlishi mumkin.\n\n💧 Choʻmilgan 5 bolaning 4 nafari shifoxonaga yotqizildi, 3 tasida gemolitik-uremik sindrom (HUS) rivojlandi.\n🦠 Kasallik sababchisi Shiga toksin ishlab chiqaruvchi Escherichia coli (STEC) O157:H7 shtammi boʻldi.\n⚠️ Qoʻzgʻatuvchi shtamm daryo choʻkindisi (sediment) va suv namunalaridan ajratib olindi.\n\n💡 <b>Amaliyotga:</b> Anamnezda ochiq suvda choʻmilganini soʻrash Shiga toksin keltirib chiqaradigan HUS ni erta tashxislash va asoratlarning oldini olishda muhim.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 3-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7547a2\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICXmsTSVMIZUlQqEFYstYVITpNLIPTAAIUKmsbzd-YSHFt2ZdrqRRCAQADAgADeQADPQQ",
+      "adminMessageId": 606,
+      "draftId": "2026-12-05-2313"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:42860266",
       "title": "Congenital Cytomegalovirus Testing Following Pennsylvania Hearing-Targeted Screening Legislation",
       "titleUz": "Eshitish skriningiga tayanib cCMV ni izlash kasallikning yarmini ham aniqlay olmaydi",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAIB0GrpHNPocRdWtVleGsyvj5qCQzOTAAKIHmsb0aNJS51OoGqpeF5GAQADAgADeQADPQQ",
       "adminMessageId": 464,
       "draftId": "2026-11-03-2328"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "publications.aap.org/pediatrics/article/158/5/e2026079049/208787/recommendations-for-the-prevention-of-respiratory",
-      "title": "Recommendations for the Prevention of Respiratory Syncytial Virus Disease in Infants and Children: Technical Report",
-      "titleUz": "AAP ning RSV profilaktikasi boʻyicha yangi tavsiyalari: kimlarni emlash kerak?",
-      "link": "https://publications.aap.org/pediatrics/article/158/5/e2026079049/208787/Recommendations-for-the-Prevention-of-Respiratory",
-      "source": "AAP",
-      "sourceFull": "American Academy of Pediatrics — Pediatrics",
-      "pubDate": "Mon, 26 Oct 2026 00:00:00 GMT",
-      "caption": "🩺 <b>AAP ning RSV profilaktikasi boʻyicha yangi tavsiyalari: kimlarni emlash kerak?</b>\n\nChaqaloqlarda respirator-sinsitsial virus (respiratory syncytial virus, RSV) ogʻir asoratlar keltirib chiqarishi mumkin.\n\n🛡️ Birinchi RSV mavsumiga kirayotgan 8 oylikkacha boʻlgan barcha chaqaloqlarga immunizatsiya tavsiya etildi.\n👶 Onasi homiladorlikda emlanmagan chaqaloqlar va xavf guruhidagi 8-19 oylik bolalar ikkinchi mavsumda emlanadi.\n💉 Hisobotda mavjud preparatlar, ularning samaradorligi va boshqa emlamalar bilan birga qoʻllash tartibi berilgan.\n\n💡 <b>Amaliyotga:</b> Yangi RSV mavsumida 8 oylikkacha boʻlgan barcha chaqaloqlarni va xavf guruhidagi 8-19 oylik bolalarni oʻz vaqtida immunizatsiya qilish zarur.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 26-oktabr 2026\n🔗 <a href=\"https://publications.aap.org/pediatrics/article/158/5/e2026079049/208787/Recommendations-for-the-Prevention-of-Respiratory\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBxmrnoQABxpLDE8EfL43sPP4KT4W9SAACjyJrG6ekQEsUD1caDC2u-gEAAwIAA3kAAz0E",
-      "adminMessageId": 454,
-      "draftId": "2026-11-02-2028"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:42966489",
-      "title": "APA Health Policy Scholars Program: Creation and evaluation of a faculty development program designed to support a scholarly approach to health policy and advocacy.",
-      "titleUz": "Pediatriyada advokasiya boʻyicha 3 yillik dastur ilmiy mahsuldorlikni oshirdi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103487",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-10-31",
-      "caption": "🩺 <b>Pediatriyada advokasiya boʻyicha 3 yillik dastur ilmiy mahsuldorlikni oshirdi</b>\n\nBolalar salomatligini himoya qilish va tibbiy siyosatga taʼsir koʻrsatish uchun shifokorlarga tizimli koʻnikma yetishmaydi.\n\n🎓 23 nafar pediatr shifokor barcha yoʻnalishlar boʻyicha oʻz bilimini boshlangʻichdan tajribali darajaga oshirdi.\n📅 HPSP — tizimli oʻquv dasturi, ustozlik va qonunchilik tajribasini oʻz ichiga olgan 3 yillik taʼlim loyihasi.\n📈 Ishtirokchi shifokorlarning maqolalari, grantlari va OAVdagi chiqishlari kabi ilmiy koʻrsatkichlari oshdi.\n\n💡 <b>Amaliyotga:</b> Tizimli va uzoq muddatli taʼlim pediatr shifokorlar uchun advokasiya va ilmiy mahsuldorlikni birga rivojlantirishga yordam beradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 31-oktabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103487\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIBx2rnoRBr82TwG-zixA-624BBIDynAAKQImsbp6RAS2WTyM5HyksJAQADAgADeQADPQQ",
-      "adminMessageId": 455,
-      "draftId": "2026-11-02-2028"
     }
   ]
 }
