@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-05-2313",
-  "createdAt": "2026-12-04T23:14:27.296Z",
+  "draftId": "2026-12-06-2241",
+  "createdAt": "2026-12-05T22:43:12.292Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43131258",
-      "title": "HIV Outbreak and Associated Hepatitis C Virus Infection Among Persons Who Inject Drugs - Penobscot County, Maine, 2023-2026.",
-      "titleUz": "PWID va uysizlar orasida OIV hamda C gepatiti tarqalishi: CDC hisoboti",
-      "link": "https://doi.org/10.15585/mmwr.mm7547a1",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "key": "pmid:43132185",
+      "title": "Antibiotics for Suspected Early-Onset Sepsis in Infants Born Preterm: The NANO Randomized Trial",
+      "titleUz": "Chala tugʻilgan chaqaloqlarda empirik antibiotiklar oʻlim va NEC xavfini kamaytiradimi?",
+      "link": "https://doi.org/10.1016/j.jpeds.2026.115421",
+      "source": "J Pediatrics",
+      "sourceFull": "The Journal of Pediatrics",
       "pubDate": "2026-12-03",
-      "caption": "🩺 <b>PWID va uysizlar orasida OIV hamda C gepatiti tarqalishi: CDC hisoboti</b>\n\nInyeksion giyohvandlar oʻrtasida infeksiyalar tarqalishini jilovlash uchun ijtimoiy va tibbiy omillarni teng koʻrish zarur.\n\n📌 OIV oʻchogʻida aniqlangan bemorlarning 90 foizi uysiz va 92 foizi C gepatiti virusi (HCV) bilan zararlangan boʻlib chiqdi.\n💉 Kurashish uchun OIV ekspress-testlari tarqatildi va uzoq taʼsirli inyeksion PrEP xizmati kengaytirildi.\n⚠️ Stigma, venoz qon tahlili topshirishdagi qiyinchiliklar va kadrlar yetishmovchiligi asosiy toʻsiq boʻlib qolmoqda.\n\n💡 <b>Amaliyotga:</b> OIV va HCV infeksiyalari tarqalganda bemorning epidemiologik hamda ijtimoiy muhitini birgalikda qamrab oluvchi sindemik yondashuv amaliyotda hal qiluvchi ahamiyatga ega.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 3-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7547a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICXWsTSSyUdrmemQpVVWJkLdn8eStIAAITKmsbzd-YSMmkGjEdgRrEAQADAgADeQADPQQ",
-      "adminMessageId": 605
+      "caption": "🩺 <b>Chala tugʻilgan chaqaloqlarda empirik antibiotiklar oʻlim va NEC xavfini kamaytiradimi?</b>\n\nBarqaror chala tugʻilgan chaqaloqlarda erta sepsisga barham berishda 72 soatlik empirik antibiotik buyurish odat tusiga kirgan.\n\n📊 Nekrotik enterokolit (NEC), kech sepsis (LOS) va oʻlim majmui antibiotikda 18.4%, platseboda 23.9% boʻldi.\n🧪 Tadqiqot 23–30 haftalik gestatsiya yoshidagi 359 nafar barqaror chala tugʻilgan chaqaloqlar orasida oʻtkazildi.\n🦠 Tasdiqlangan erta boshlanuvchi sepsis (EOS) chaqaloqlarning faqat 1.7 foizida (6 nafarida) qayd etildi.\n\n💡 <b>Amaliyotga:</b> Empirik antibiotiklar oʻlim va asoratlarni statistik ishonchli kamaytirmadi (P=0.16). Amaliyotni oʻzgartirish uchun qoʻshimcha tadqiqotlar talab etiladi.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 3-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115421\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICYWsUk3TKeEPld3bUqRIdRhL_klxJAAJoJWsbIfaoSAJFFxp14kBnAQADAgADeQADPQQ",
+      "adminMessageId": 609
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43131149",
-      "title": "Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water - California, June-July 2025.",
-      "titleUz": "STEC O157:H7 infeksiyasi avj olishi: 5 nafar boladan 3 tasida HUS rivojlandi",
-      "link": "https://doi.org/10.15585/mmwr.mm7547a2",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
-      "pubDate": "2026-12-03",
-      "caption": "🩺 <b>STEC O157:H7 infeksiyasi avj olishi: 5 nafar boladan 3 tasida HUS rivojlandi</b>\n\nOchiq suv havzalarida choʻmilish bolalarda Shiga toksin ishlab chiqaruvchi E. coli chaqirgan ogʻir HUS ga sabab boʻlishi mumkin.\n\n💧 Choʻmilgan 5 bolaning 4 nafari shifoxonaga yotqizildi, 3 tasida gemolitik-uremik sindrom (HUS) rivojlandi.\n🦠 Kasallik sababchisi Shiga toksin ishlab chiqaruvchi Escherichia coli (STEC) O157:H7 shtammi boʻldi.\n⚠️ Qoʻzgʻatuvchi shtamm daryo choʻkindisi (sediment) va suv namunalaridan ajratib olindi.\n\n💡 <b>Amaliyotga:</b> Anamnezda ochiq suvda choʻmilganini soʻrash Shiga toksin keltirib chiqaradigan HUS ni erta tashxislash va asoratlarning oldini olishda muhim.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 3-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7547a2\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICXmsTSVMIZUlQqEFYstYVITpNLIPTAAIUKmsbzd-YSHFt2ZdrqRRCAQADAgADeQADPQQ",
-      "adminMessageId": 606
+      "key": "pmid:43000053",
+      "title": "Father-Inclusive Perinatal Obesity Prevention: A Randomized Clinical Trial",
+      "titleUz": "Otalarni profilaktikaga jalb qilish goʻdaklarda tez vazn ortishini sezilarli kamaytirdi",
+      "link": "https://doi.org/10.1542/peds.2025-075313",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "pubDate": "2026-12-01",
+      "caption": "🩺 <b>Otalarni profilaktikaga jalb qilish goʻdaklarda tez vazn ortishini sezilarli kamaytirdi</b>\n\nErta yoshdagi semizlik profilaktikasiga koʻpincha faqat onalar jalb etiladi, lekin otalarning ham taʼsiri kam emas.\n\n📉 Virtual dastur goʻdaklarda 6 va 12 oylikda tez vazn ortish xavfini kamaytirdi (aOR 0,42 va 0,49).\n👥 227 ta ota-ona juftligida oʻtkazilgan RCT da 3 ta virtual sessiya va multimedia kontenti qoʻllandi.\n👨‍👦 Otalarda 6 oylikda BMI (-1,08) kamaydi, lekin 12 oylikda goʻdaklar semizligi koʻrsatkichi oʻzgarmadi.\n\n💡 <b>Amaliyotga:</b> Goʻdaklar meʼyoridan ortiq vazn yigʻishini kamaytirish uchun profilaktik maslahatlarga otalarni ham faol jalb etish lozim.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2025-075313\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICYmsUk4CFPtU2NxiBbkc6qSSDu_TOAAJpJWsbIfaoSIP5T72-ySESAQADAgADeQADPQQ",
+      "adminMessageId": 610
     }
   ]
 }
