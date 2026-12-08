@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-07-2245",
-  "createdAt": "2026-12-06T22:49:18.000Z",
+  "draftId": "2026-12-08-0459",
+  "createdAt": "2026-12-08T05:00:31.607Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43002413",
-      "title": "Air Pollution and Atopic Dermatitis in Children: A Systematic Review and Meta-Analysis",
-      "titleUz": "Havo ifloslanishi bolalarda atopik dermatit xavfini oshiradi",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.5020",
+      "key": "pmid:42804175",
+      "title": "Cardiovascular Disease Risk Among Childhood and Young Adult Cancer Survivors: A Systematic Review and Meta-Analysis",
+      "titleUz": "CAYA saratonini oʻtkazganlarda yurak-qon tomir kasalliklari xavfi 2 baravargacha yuqori",
+      "link": "https://doi.org/10.1001/jamapediatrics.2026.4478",
       "source": "JAMA Pediatrics",
       "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-11-09",
-      "caption": "🩺 <b>Havo ifloslanishi bolalarda atopik dermatit xavfini oshiradi</b>\n\nAtopik dermatitli bolalarda xurujlar va shifokorga murojaat koʻpayishiga atrofdagi havo ifloslanishi bevosita taʼsir qiladi.\n\n📊 NO2 va SO2 har 10 µg/m³ ga oshganda atopik dermatitli bolalarning ambulator murojaati 3.5-4 baravarga koʻpaydi.\n🔍 52 ta kuzatuv tadqiqoti tahlilida PM2.5 va PM10 zarrachalari kasallik tarqalish darajasini oshirishi koʻrsatildi.\n⚠️ Havo ifloslanishining kasallik ogʻirligi yoki yangi rivojlanishiga (incidence) taʼsiri aniq tasdiqlanmadi.\n\n💡 <b>Amaliyotga:</b> Pediatr va allergologlar atopik dermatit retsidivlarida havodagi azot dioksidi va PM zarrachalarining taʼsirini inobatga olishlari lozim.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 9-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5020\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICZWsV5em3n6im91xAPYo3ug8ENQM2AALgJGsbnE2xSBgboBKYaOIBAQADAgADeQADPQQ",
-      "adminMessageId": 613
+      "pubDate": "2026-12-01",
+      "caption": "🩺 <b>CAYA saratonini oʻtkazganlarda yurak-qon tomir kasalliklari xavfi 2 baravargacha yuqori</b>\n\nSaratonni yenggan bolalar va yoshlarda yillar oʻtsa ham jiddiy kardiologik asoratlar kelib chiqish xavfi saqlanadi.\n\n🫀 Bemorlarda yurak-qon tomir kasalliklari (CVD) xavfi 99% ga yuqori boʻldi (RR 1,99; 95% CI 1,66-2,40).\n📊 Kohort tadqiqotida 536 399 nafar saratondan omon qolgan bemor va 1,8 mln sogʻlom tengdoshi taqqoslandi.\n👶 Bolalikda saraton oʻtkazganlarda xavf (RR 2,48) yosh kattalarga (RR 1,61) nisbatan yuqoriroq chiqdi.\n\n💡 <b>Amaliyotga:</b> Saratonni boshdan kechirgan bemorlarni tashxis qoʻyilganidan 20 yil oʻtib ham uzoq muddatli kardiologik nazoratda tutish zarur.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.4478\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICaWsXjuXungvUiqtFS0t1uhrJOq6XAAK-I2sbnE25SJBsjdWMoo6WAQADAgADeQADPQQ",
+      "adminMessageId": 617
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:42860259",
-      "title": "Living With Known Unknowns: Prognostic Uncertainty in Congenital Cytomegalovirus Following Diagnosis",
-      "titleUz": "Tugʻma sitomegalovirusda prognoz noaniqligi va erta tashxisning oʻrni",
-      "link": "https://doi.org/10.1542/hpeds.2026-009558",
-      "source": "Hospital Pediatrics",
-      "sourceFull": "Hospital Pediatrics — AAP",
+      "key": "pmid:42734908",
+      "title": "Individually Targeted Human Milk Fortification: A Randomized Clinical Trial",
+      "titleUz": "Chala tugʻilgan chaqaloqlarda ona sutini individual boyitish kutilgan samarani bermadi",
+      "link": "https://doi.org/10.1001/jamapediatrics.2026.4220",
+      "source": "JAMA Pediatrics",
+      "sourceFull": "JAMA Pediatrics",
       "pubDate": "2026-12-01",
-      "caption": "🩺 <b>Tugʻma sitomegalovirusda prognoz noaniqligi va erta tashxisning oʻrni</b>\n\nTugʻma sitomegalovirus (congenital cytomegalovirus, cCMV) tashxisidan soʻng prognoz noaniqligi ota-onalarda uzoq saqlanadi.\n\n🩺 Erta tashxis prognozni toʻliq aniq qilmasa ham, cCMV boʻlgan bolalar ota-onalariga aniq harakat yoʻnalishini berdi.\n👥 Tadqiqotda cCMV boʻlgan 41 nafar bola ota-onasining tajribasi va emotsional holati sifat jihatdan tahlil qilindi.\n💡 Axborot yetishmasligi xavotirni oshirdi, ammo barvaqt tashxis tibbiy kuzatuv va aralashuvni oʻz vaqtida boshlashga yordam berdi.\n\n💡 <b>Amaliyotga:</b> cCMV da shifokorlar faqat tashxis bilan cheklanmay, ota-onalarga uzoq muddatli noaniqliklar haqida toʻgʻri tushuncha berishi va davomiy kuzatuvni taʼminlashi zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009558\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICZmsV5m3MQm_gFDwqIUkqPLHnpR_YAALhJGsbnE2xSGGblv8EDpYmAQADAgADeQADPQQ",
-      "adminMessageId": 614
+      "caption": "🩺 <b>Chala tugʻilgan chaqaloqlarda ona sutini individual boyitish kutilgan samarani bermadi</b>\n\nChuqur chala tugʻilgan chaqaloqlarni oʻsishini taʼminlashda sut tarkibini apparatda analiz qilib boyitish haqiqatdan ham shartmi?\n\n📊 Individual boyitish va standart guruh orasida vazn, boʻy, tana tarkibi va bosh miya MRT koʻrsatkichlarida farq boʻlmadi.\n👶 Gestatsiya yoshi 24–30 hafta boʻlgan 130 nafar chala tugʻilgan chaqaloq randomizatsiyalangan klinik sinovga (RCT) kiritildi.\n🥛 Standart guruhda ham oqsil va energiya qabul qilish darajasi tavsiya etilgan xalqaro normadan yuqori boʻldi.\n\n💡 <b>Amaliyotga:</b> Natijalar amaliyotni oʻzgartirmaydi: standart fortifikatsiya yetarli oqsil beradi, suti analiz qilib individual boyitish esa qoʻshimcha afzallik koʻrsatmaydi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.4220\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICamsXju-AVhpaV32vJ2iR6UdW6vzkAALAI2sbnE25SL0YwghHBLelAQADAgADeQADPQQ",
+      "adminMessageId": 618
     }
   ]
 }
