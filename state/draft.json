@@ -1,35 +1,6 @@
 {
-  "draftId": "2026-12-10-0614",
-  "createdAt": "2026-12-10T06:16:41.090Z",
-  "status": "pending",
-  "options": [
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:43153018",
-      "title": "Anti-TNF combination therapy with immunomodulators vs anti-TNF monotherapy in pediatric inflammatory bowel disease: a systematic review and meta-analysis",
-      "titleUz": "Bolalar IBDsida anti-TNF va immunomodulyator kombinatsiyasi javob yoʻqolish xavfini kamaytiradi",
-      "link": "https://doi.org/10.1007/s00431-026-07687-8",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-12-08",
-      "caption": "🩺 <b>Bolalar IBDsida anti-TNF va immunomodulyator kombinatsiyasi javob yoʻqolish xavfini kamaytiradi</b>\n\nBolalarda ichakning yalligʻlanish kasalligida anti-TNF monoterapiyasi dori taʼsirining yoʻqolishiga sabab boʻlishi mumkin.\n\n💊 Kombinatsiyalangan terapiya dori darajasini oshirdi va javob yoʻqolishi xavfini sezilarli kamaytirdi (P=0.004).\n📊 Meta-analizga anti-TNF ishlatmagan 3 512 nafar IBD boʻlgan bola va 20 ta tadqiqot kiritildi.\n⚖️ Klinik remissiya va davomlilikda farq boʻlmadi, lekin monoterapiyada davo muvaffaqiyatsizligi koʻproq kuzatildi.\n\n💡 <b>Amaliyotga:</b> Immunomodulyator bilan kombinatsiya anti-TNF darajasini saqlab, javob yoʻqolishini kamaytiradi. Biroq klinik remissiya darajasi monoterapiya bilan bir xil.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 8-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07687-8\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICcWsaQ7jfnkz2GenLfeQGNphVb0f4AAKUIWsb5N3RSDbGvN3_vNy1AQADAgADeQADPQQ",
-      "adminMessageId": 625
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:43154455",
-      "title": "A Learning Health Systems Evaluation of Respiratory Assessment and High-Flow Nasal Cannula Use in a Bronchiolitis Pathway",
-      "titleUz": "Bronxiolitda HFNC terapiyasini qoʻllash: protokol va amaliyot tafovuti",
-      "link": "https://doi.org/10.1016/j.acap.2026.103770",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-12-08",
-      "caption": "🩺 <b>Bronxiolitda HFNC terapiyasini qoʻllash: protokol va amaliyot tafovuti</b>\n\nYagona klinik tavsiyalar boʻlishiga qaramay, bronxiolitda HFNC kislorod terapiyasini tayinlash shifoxonalarda turlicha kechmoqda.\n\n🫁 HFNC (high-flow nasal cannula) olgan 334 nafar bronxiolitli bolalarning 90.6% ida ogʻirlik darajasi yengil/oʻrta edi.\n📊 Yengil va oʻrta bronxiolitda HFNC qoʻllash Florida shifoxonalarida 83.5%, Delawareʼda esa 44.6% boʻldi.\n⚖️ HFNC yengil/oʻrta darajali bolalarning 75.2% ida, ogʻir bronxioliti (BSS) bor bolalarning 88.9% ida qoʻllandi.\n\n💡 <b>Amaliyotga:</b> Protokol bir xil boʻlsa ham, amaliyotda HFNC tayinlash keskin farq qilmoqda. Shifokorlar ogʻirlik shkalasi (BSS) koʻrsatkichlariga aniqroq tayanishi zarur.\n\n📚 <b>Manba:</b> Academic Pediatrics · 8-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103770\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICcmsaQ8iDy0xskpW2qhhoTtImGIu8AAKVIWsb5N3RSHlZ7EkbRxKIAQADAgADeQADPQQ",
-      "adminMessageId": 626
-    }
-  ]
+  "draftId": "2026-12-11-0802",
+  "createdAt": "2026-12-11T08:03:44.361Z",
+  "status": "failed",
+  "options": []
 }
