@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43165461",
+      "title": "Prevalence of Diabetic Retinopathy Assessments Among Adults with Diabetes - United States, 2022-2024",
+      "titleUz": "Diabetik retinopatiya skriningida 72.8 foiz kattalar yillik koʻrikdan oʻtgan",
+      "link": "https://doi.org/10.15585/mmwr.mm7548a2",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "pubDate": "2026-12-10",
+      "caption": "🩺 <b>Diabetik retinopatiya skriningida 72.8 foiz kattalar yillik koʻrikdan oʻtgan</b>\n\nDiabetik retinopatiya koʻrishni yoʻqotish xavfini soladi, shuning uchun yillik muntazam skrining oʻtkazish shart.\n\n👁️ Diabeti bor kattalarning 72.8% i soʻnggi bir yilda diabetik retinopatiya (diabetic retinopathy, DR) koʻrigidan oʻtgan.\n📸 Bemorlarning 58% i ham qorachiqni kengaytirib koʻrish, ham fundus-fotografiyadan (nonmydriatic) foydalangan.\n📉 Tibbiy sugʻurtasiz va ispan tilli (Hispanic/Latino) bemorlar orasida skrining darajasi sezilarli past boʻldi.\n\n💡 <b>Amaliyotga:</b> Birlamchi boʻgʻinda koʻz qorachigʻini kengaytirmaydigan fundus kameralaridan foydalanish DR skriningi qamrovini sezilarli oshirish imkonini beradi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7548a2\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICeGsdAc-RfvZ6H_bdH90Ey6FIeIB-AAJwJ2sb8vLoSETU0r4RdvoGAQADAgADeQADPQQ",
+      "adminMessageId": 632,
+      "draftId": "2026-12-12-0811"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43161055",
+      "title": "Towards early diagnosis of childhood suprasellar brain tumours through improved growth monitoring: a cohort study",
+      "titleUz": "Suprasellar miya oʻsmalarini boʻy va BMI monitoringi orqali erta aniqlash",
+      "link": "https://doi.org/10.1136/archdischild-2026-331384",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-09",
+      "caption": "🩺 <b>Suprasellar miya oʻsmalarini boʻy va BMI monitoringi orqali erta aniqlash</b>\n\nSuprasellar miya oʻsmalari (suprasellar brain tumours, SBT) koʻpincha kech aniqlanadi, ammo oʻsish dinamikasi buni oʻzgartirishi mumkin.\n\n📈 Boʻy va tana massasi indeksi (body mass index, BMI) oʻzgarishi mezonlarini qoʻshish SBT tashxisidagi kechikishni kamaytiradi.\n📊 Tadqiqotda SBT boʻlgan 163 nafar bola (58 kraniofaringioma, 82 glioma, 23 germinogen oʻsma) va 10 942 nazorat guruhi taqqoslandi.\n🎯 Boʻy oʻsishi sekinlashishi va nomutanosib vazn ortishi birga kelishi yuqori spetsifiklik bilan erta tashxis imkonini beradi.\n\n💡 <b>Amaliyotga:</b> Bolalarda boʻy oʻsishi sekinlashib, vazn nomutanosib ortsa, nevrologik belgilarni kutmasdan endokrinolog va neyrovisualizatsiya koʻrigiga yoʻnaltirish lozim.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 9-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-331384\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICeWsdAd2IKYONeSa51tFMFaCoTztpAAJxJ2sb8vLoSLEDOAqCCKYNAQADAgADeQADPQQ",
+      "adminMessageId": 633,
+      "draftId": "2026-12-12-0811"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:43153018",
       "title": "Anti-TNF combination therapy with immunomodulators vs anti-TNF monotherapy in pediatric inflammatory bowel disease: a systematic review and meta-analysis",
       "titleUz": "Bolalar IBDsida anti-TNF va immunomodulyator kombinatsiyasi javob yoʻqolish xavfini kamaytiradi",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAIB6Grw2ygvdpQditu7SGDCnxr1P0NqAAKYI2sb_J2JS-29Q-63J7jzAQADAgADeQADPQQ",
       "adminMessageId": 488,
       "draftId": "2026-11-09-2026"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:42970265",
-      "title": "SARS-CoV-2 mRNA Vaccination in Pregnancy and Child Neurodevelopment at 18 to 30 Months",
-      "titleUz": "Homiladorlikda mRNK vaksinasi bolaning asab tizimi rivojlanishiga taʼsir qiladimi?",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.5142",
-      "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-11-02",
-      "caption": "🩺 <b>Homiladorlikda mRNK vaksinasi bolaning asab tizimi rivojlanishiga taʼsir qiladimi?</b>\n\nHomilador ayollarni emlashda eng koʻp beriladigan savol — bu boʻlajak bolaning asab tizimi va ruhiyatiga taʼsir qiladimi?\n\n🧠 ASQ-3 soʻrovnomasida emlangan va emlanmagan analar farzandlari ballari teng boʻldi (255 vs 260 ball, farq -3.4).\n📊 Istiqbolli tadqiqotda 18–30 oylik 434 nafar bola (217 juftlik) barcha demografik omillar boʻyicha solishtirildi.\n👶 Autizm va xulq-atvor koʻrsatkichlarida (M-CHAT, CBCL) ham guruhlar oʻrtasida biror-bir farq kuzatilmadi.\n\n💡 <b>Amaliyotga:</b> Homiladorlikda yoki undan 30 kun oldin mRNK vaksinasini olish 18–30 oylik bolalarda psixomotor va ruhiy rivojlanish ortda qolishi xavfini oshirmaydi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 2-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5142\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIB42rvhnW_DSCi1WmlbcWE-AAByPlHxQAC2CFrG6AleUtrk6nydZZYDgEAAwIAA3kAAz0E",
-      "adminMessageId": 483,
-      "draftId": "2026-11-08-2012"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:42821514",
-      "title": "Unannounced Drills Using Patient Actors to Evaluate Health Care Facility Readiness for Infectious Disease Outbreaks - New Jersey, New York, and U.S. Virgin Islands, January-June 2026",
-      "titleUz": "Yuqumli kasalliklar xavfida shifokorlarning atigi 25 foizi toʻliq SHVAV ishlatgan",
-      "link": "https://doi.org/10.15585/mmwr.mm7538a1",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
-      "pubDate": "2026-10-01",
-      "caption": "🩺 <b>Yuqumli kasalliklar xavfida shifokorlarning atigi 25 foizi toʻliq SHVAV ishlatgan</b>\n\nTibbiyot muassasalarining kutilmagan epidemiologik xavflarga tayyorgarlik darajasi amaliyotda har doim ham yetarli emas.\n\n🚨 Parrandalar grippi A(H5) ssenariysida bemorga niqob taqish va izolyatsiya qilish 60% holatda bir vaqtda bajarildi.\n🕵️ 73 ta yashirin simulyatsiya mashgʻulotida shifokorlarning 25 foizi toʻliq shaxsiy himoya vositalarini kiydi.\n⏱️ Bemorga niqob taqishgacha 2 daqiqa (maqsad: 1 min), izolyatsiyagacha 11 daqiqa (maqsad: 10 min) vaqt ketdi.\n\n💡 <b>Amaliyotga:</b> Kasallikni tez aniqlash, bemorni izolyatsiya qilish va tibbiyot xodimlarining shaxsiy himoya vositalarini (PPE) kiyish intizomini oshirish zarur.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 1-oktabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7538a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIB5GrvhoY5xkOyMSWeDoORnDwiOwXqAALZIWsboCV5S-B_EVDdIGHTAQADAgADeQADPQQ",
-      "adminMessageId": 484,
-      "draftId": "2026-11-08-2012"
     }
   ]
 }

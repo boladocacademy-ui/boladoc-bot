@@ -1,6 +1,35 @@
 {
-  "draftId": "2026-12-11-0802",
-  "createdAt": "2026-12-11T08:03:44.361Z",
-  "status": "failed",
-  "options": []
+  "draftId": "2026-12-12-0811",
+  "createdAt": "2026-12-12T08:12:13.446Z",
+  "status": "pending",
+  "options": [
+    {
+      "index": 0,
+      "label": "A",
+      "key": "pmid:43165461",
+      "title": "Prevalence of Diabetic Retinopathy Assessments Among Adults with Diabetes - United States, 2022-2024",
+      "titleUz": "Diabetik retinopatiya skriningida 72.8 foiz kattalar yillik koʻrikdan oʻtgan",
+      "link": "https://doi.org/10.15585/mmwr.mm7548a2",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "pubDate": "2026-12-10",
+      "caption": "🩺 <b>Diabetik retinopatiya skriningida 72.8 foiz kattalar yillik koʻrikdan oʻtgan</b>\n\nDiabetik retinopatiya koʻrishni yoʻqotish xavfini soladi, shuning uchun yillik muntazam skrining oʻtkazish shart.\n\n👁️ Diabeti bor kattalarning 72.8% i soʻnggi bir yilda diabetik retinopatiya (diabetic retinopathy, DR) koʻrigidan oʻtgan.\n📸 Bemorlarning 58% i ham qorachiqni kengaytirib koʻrish, ham fundus-fotografiyadan (nonmydriatic) foydalangan.\n📉 Tibbiy sugʻurtasiz va ispan tilli (Hispanic/Latino) bemorlar orasida skrining darajasi sezilarli past boʻldi.\n\n💡 <b>Amaliyotga:</b> Birlamchi boʻgʻinda koʻz qorachigʻini kengaytirmaydigan fundus kameralaridan foydalanish DR skriningi qamrovini sezilarli oshirish imkonini beradi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7548a2\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICeGsdAc-RfvZ6H_bdH90Ey6FIeIB-AAJwJ2sb8vLoSETU0r4RdvoGAQADAgADeQADPQQ",
+      "adminMessageId": 632
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43161055",
+      "title": "Towards early diagnosis of childhood suprasellar brain tumours through improved growth monitoring: a cohort study",
+      "titleUz": "Suprasellar miya oʻsmalarini boʻy va BMI monitoringi orqali erta aniqlash",
+      "link": "https://doi.org/10.1136/archdischild-2026-331384",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-09",
+      "caption": "🩺 <b>Suprasellar miya oʻsmalarini boʻy va BMI monitoringi orqali erta aniqlash</b>\n\nSuprasellar miya oʻsmalari (suprasellar brain tumours, SBT) koʻpincha kech aniqlanadi, ammo oʻsish dinamikasi buni oʻzgartirishi mumkin.\n\n📈 Boʻy va tana massasi indeksi (body mass index, BMI) oʻzgarishi mezonlarini qoʻshish SBT tashxisidagi kechikishni kamaytiradi.\n📊 Tadqiqotda SBT boʻlgan 163 nafar bola (58 kraniofaringioma, 82 glioma, 23 germinogen oʻsma) va 10 942 nazorat guruhi taqqoslandi.\n🎯 Boʻy oʻsishi sekinlashishi va nomutanosib vazn ortishi birga kelishi yuqori spetsifiklik bilan erta tashxis imkonini beradi.\n\n💡 <b>Amaliyotga:</b> Bolalarda boʻy oʻsishi sekinlashib, vazn nomutanosib ortsa, nevrologik belgilarni kutmasdan endokrinolog va neyrovisualizatsiya koʻrigiga yoʻnaltirish lozim.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 9-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-331384\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICeWsdAd2IKYONeSa51tFMFaCoTztpAAJxJ2sb8vLoSLEDOAqCCKYNAQADAgADeQADPQQ",
+      "adminMessageId": 633
+    }
+  ]
 }
