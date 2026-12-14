@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-13-0623",
-  "createdAt": "2026-12-13T06:26:35.543Z",
+  "draftId": "2026-12-14-0623",
+  "createdAt": "2026-12-14T06:25:45.840Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43172768",
-      "title": "Long-term surgery rates after intranasal sprays for sleep-disordered breathing in children: long-term follow-up of a randomised clinical trial",
-      "titleUz": "Uyquda nafas buzilishida burun spreyi operatsiya xavfini kamaytiradimi?",
-      "link": "https://doi.org/10.1136/archdischild-2026-330733",
-      "source": "Arch Dis Child",
-      "sourceFull": "Archives of Disease in Childhood — BMJ",
-      "pubDate": "2026-12-11",
-      "caption": "🩺 <b>Uyquda nafas buzilishida burun spreyi operatsiya xavfini kamaytiradimi?</b>\n\nBolalardagi uyquda nafas buzilishi koʻpincha jarrohlik amaliyotiga sabab boʻladi.\n\n📊 3 yillik operatsiya chastotasi mometazon (33%) va shoʻr suv (31%) guruhlarida deyarli bir xil boʻldi.\n👥 Uyquda nafas buzilishi (SDB) boʻlgan 3–12 yoshli 276 nafar bola 6 hafta davomida spreylar bilan kuzatildi.\n📉 6 haftada simptomlari toʻliq yoʻqolgan bolalarda jarrohlik xavfi 16,1 foizga pastroq kuzatildi.\n\n💡 <b>Amaliyotga:</b> Mometazon shoʻr suvga nisbatan operatsiya xavfini kamaytirmadi (P=0,78). Lekin dastlabki spreyga ijobiy javob bergan bolalarda keyingi 3 yilda operatsiya ehtimoli past boʻladi.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 11-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330733\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICfGseOkzB-QI8ri2zFeCW93H2HlWfAAKFJGsbP7LxSH48gYNzZLhNAQADAgADeQADPQQ",
-      "adminMessageId": 636
+      "key": "pmid:43166627",
+      "title": "Caregivers' Attitudes to Exception from Informed Consent in Pediatric Research",
+      "titleUz": "Shoshilinch pediatriyada roziliksiz tadqiqotlar (EFIC): ota-onalarning 63.7 foizi rozi",
+      "link": "https://doi.org/10.1016/j.acap.2026.103768",
+      "source": "Academic Pediatrics",
+      "sourceFull": "Academic Pediatrics",
+      "pubDate": "2026-12-10",
+      "caption": "🩺 <b>Shoshilinch pediatriyada roziliksiz tadqiqotlar (EFIC): ota-onalarning 63.7 foizi rozi</b>\n\nShoshilinch holatlarda ota-onadan oldindan rozilik olishga vaqt boʻlmasligi pediatrik tadqiqotlarni qiyinlashtiradi.\n\n📊 Shoshilinch tibbiy yordamda axborotlashtirilgan rozilikdan istisno (EFIC) tadqiqotlariga ota-onalarning 63.7% rozi boʻldi.\n🏥 5 davlatdagi 23 boʻlimda 4 698 ota-ona soʻralganda, 63.4 foizi shoshilinch tadqiqotni zudlik bilan boshlashni qoʻlladi.\n💉 Farzandini emlatgan va ilgari tadqiqotda qatnashgan ota-onalar EFIC tartibiga koʻproq rozilik bildirdi (OR 1.65 va 1.77).\n\n💡 <b>Amaliyotga:</b> Shoshilinch sharoitda tadqiqot xavf-manfaatini aniq tushuntirish va ota-onalar bilan toʻgʻri muloqot qilish ularning roziligini sezilarli oshiradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103768\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICgGsfi8HXhibfjZvplKkBWhdJatxlAALDKmsbP7L5SGANSLeqsWtYAQADAgADeQADPQQ",
+      "adminMessageId": 640
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43165077",
-      "title": "Efficacy and safety of once-weekly PEG-rhGH versus daily GH in children with Noonan syndrome: a 52-week, randomized controlled trial",
-      "titleUz": "Noonan sindromida haftada bir martalik oʻsish gormoni kunlik inʼeksiya kabi samarali boʻldi",
-      "link": "https://doi.org/10.1007/s00431-026-07730-8",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
+      "key": "pmid:43165479",
+      "title": "Severe Pertussis - United States, 2016-2024",
+      "titleUz": "CDC: 2 oylikkacha chaqaloqlarda ogʻir koʻkyoʻtal va gospitalizatsiya xavfi eng yuqori",
+      "link": "https://doi.org/10.15585/mmwr.mm7548a3",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
       "pubDate": "2026-12-10",
-      "caption": "🩺 <b>Noonan sindromida haftada bir martalik oʻsish gormoni kunlik inʼeksiya kabi samarali boʻldi</b>\n\nNoonan sindromli bolalarda boʻy oʻstirish uchun har kungi inʼeksiyalar uzoq muddatli davolanishga amal qilishni qiyinlashtiradi.\n\n📈 Haftalik PEG-rhGH bilan yillik oʻsish tezligi 10,05 sm/yil, kunlik inʼeksiya guruhida esa 8,65 sm/yil boʻldi.\n🔬 Molekulyar tasdiqlangan Noonan sindromi boʻlgan 30 nafar balogʻatgacha yoshdagi bolada 52 haftalik RCT oʻtkazildi.\n🫀 Exokardiografiyada miokard gipertrofiyasi kuzatilmadi, suyak mineral zichligi haftalik guruhda barqaror saqlandi.\n\n💡 <b>Amaliyotga:</b> Haftalik PEG-rhGH qulay va samarali, ammo oʻsish tezligidagi farq statistik chegarada (P=0.058). Boshlangʻich yurak patologiyasini inkor qilib, keyin qoʻllash maqsadga muvofiq.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07730-8\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICfWseOpsZ_GolOAgLm1Yd-Rs8Kq8NAAKGJGsbP7LxSDrYOd7eTzkOAQADAgADeQADPQQ",
-      "adminMessageId": 637
+      "caption": "🩺 <b>CDC: 2 oylikkacha chaqaloqlarda ogʻir koʻkyoʻtal va gospitalizatsiya xavfi eng yuqori</b>\n\nKoʻkyoʻtal hatto surunkali kasalligi boʻlmagan chaqaloqlarda ham ogʻir kechadi va reanimatsiyaga sabab boʻladi.\n\n👶 2 oylikkacha chaqaloqlarning 62% kasalxonaga yotqizilgan va ularning 39% reanimatsiyaga muhtoj boʻlgan.\n📊 12 002 nafar koʻkyoʻtal bilan kasallangan bemorning 427 nafari (4%) kasalxonaga yotqizildi, 7 ta oʻlim kuzatildi.\n🛡️ Emlash taqvimidan ortda qolgan 2 oy — 17 yoshli bolalarda kasalxonaga yotqizilish xavfi 2,4 baravar yuqori boʻldi.\n\n💡 <b>Amaliyotga:</b> Homilador ayollarni har bir homiladorlikda va bolalarni oʻz vaqtida koʻkyoʻtalga qarshi emlash chaqaloqlar hayotini saqlab qoladi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7548a3\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICgWsfi-nE-cR_AZr59YlUfii4iv-DAALHKmsbP7L5SH-p91P_VO0GAQADAgADeQADPQQ",
+      "adminMessageId": 641
     }
   ]
 }
