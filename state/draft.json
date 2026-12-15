@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-14-0623",
-  "createdAt": "2026-12-14T06:25:45.840Z",
+  "draftId": "2026-12-15-1238",
+  "createdAt": "2026-12-15T12:44:00.225Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43166627",
-      "title": "Caregivers' Attitudes to Exception from Informed Consent in Pediatric Research",
-      "titleUz": "Shoshilinch pediatriyada roziliksiz tadqiqotlar (EFIC): ota-onalarning 63.7 foizi rozi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103768",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-12-10",
-      "caption": "🩺 <b>Shoshilinch pediatriyada roziliksiz tadqiqotlar (EFIC): ota-onalarning 63.7 foizi rozi</b>\n\nShoshilinch holatlarda ota-onadan oldindan rozilik olishga vaqt boʻlmasligi pediatrik tadqiqotlarni qiyinlashtiradi.\n\n📊 Shoshilinch tibbiy yordamda axborotlashtirilgan rozilikdan istisno (EFIC) tadqiqotlariga ota-onalarning 63.7% rozi boʻldi.\n🏥 5 davlatdagi 23 boʻlimda 4 698 ota-ona soʻralganda, 63.4 foizi shoshilinch tadqiqotni zudlik bilan boshlashni qoʻlladi.\n💉 Farzandini emlatgan va ilgari tadqiqotda qatnashgan ota-onalar EFIC tartibiga koʻproq rozilik bildirdi (OR 1.65 va 1.77).\n\n💡 <b>Amaliyotga:</b> Shoshilinch sharoitda tadqiqot xavf-manfaatini aniq tushuntirish va ota-onalar bilan toʻgʻri muloqot qilish ularning roziligini sezilarli oshiradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103768\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICgGsfi8HXhibfjZvplKkBWhdJatxlAALDKmsbP7L5SGANSLeqsWtYAQADAgADeQADPQQ",
-      "adminMessageId": 640
+      "key": "publications.aap.org/pediatrics/article/158/supplement 3/s31/211555/randomized-trial-of-milk-oral-immunotherapy-fixed",
+      "title": "Randomized Trial of Milk Oral Immunotherapy: Fixed Low-Dose vs Escalation to Medium-Dose",
+      "titleUz": "Sigʻir suti allergiyasida OIT: dozani oshirmay past dozada ushlash xavfsizroq",
+      "link": "https://publications.aap.org/pediatrics/article/158/Supplement%203/S31/211555/Randomized-Trial-of-Milk-Oral-Immunotherapy-Fixed",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "pubDate": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "caption": "🩺 <b>Sigʻir suti allergiyasida OIT: dozani oshirmay past dozada ushlash xavfsizroq</b>\n\nOgʻir sigʻir suti allergiyasida immunoterapiya dozasini oshirish har doim ham shart emas.\n\n🥛 2 yilda 25 ml sutga chidamlilik past doza va doza oshirilgan guruhda deyarli teng chiqdi: 47% va 44%.\n👶 Randomizatsiyalangan sinovda ogʻiz orqali immunoterapiya (oral immunotherapy, OIT) olgan 64 nafar bola qatnashdi.\n⚠️ Belgilangan past doza guruhida alomatlar chastotasi 4 baravar kam boʻldi: 1-yilda 0.9% ga qarshi 3.8%.\n\n💡 <b>Amaliyotga:</b> Dozani oshirmasdan past doza OIT rejimida qolish samaradorlikni yoʻqotmagan holda davolash xavfsizligini oshiradi.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://publications.aap.org/pediatrics/article/158/Supplement%203/S31/211555/Randomized-Trial-of-Milk-Oral-Immunotherapy-Fixed\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAIChGshNeG-b6wn5n4Dq7VuU4KtpqpxAAJTLmsbt94ISVc7Ue-S5BagAQADAgADeQADPQQ",
+      "adminMessageId": 644
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43165479",
-      "title": "Severe Pertussis - United States, 2016-2024",
-      "titleUz": "CDC: 2 oylikkacha chaqaloqlarda ogʻir koʻkyoʻtal va gospitalizatsiya xavfi eng yuqori",
-      "link": "https://doi.org/10.15585/mmwr.mm7548a3",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
-      "pubDate": "2026-12-10",
-      "caption": "🩺 <b>CDC: 2 oylikkacha chaqaloqlarda ogʻir koʻkyoʻtal va gospitalizatsiya xavfi eng yuqori</b>\n\nKoʻkyoʻtal hatto surunkali kasalligi boʻlmagan chaqaloqlarda ham ogʻir kechadi va reanimatsiyaga sabab boʻladi.\n\n👶 2 oylikkacha chaqaloqlarning 62% kasalxonaga yotqizilgan va ularning 39% reanimatsiyaga muhtoj boʻlgan.\n📊 12 002 nafar koʻkyoʻtal bilan kasallangan bemorning 427 nafari (4%) kasalxonaga yotqizildi, 7 ta oʻlim kuzatildi.\n🛡️ Emlash taqvimidan ortda qolgan 2 oy — 17 yoshli bolalarda kasalxonaga yotqizilish xavfi 2,4 baravar yuqori boʻldi.\n\n💡 <b>Amaliyotga:</b> Homilador ayollarni har bir homiladorlikda va bolalarni oʻz vaqtida koʻkyoʻtalga qarshi emlash chaqaloqlar hayotini saqlab qoladi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 10-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7548a3\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICgWsfi-nE-cR_AZr59YlUfii4iv-DAALHKmsbP7L5SH-p91P_VO0GAQADAgADeQADPQQ",
-      "adminMessageId": 641
+      "key": "2857468",
+      "title": "Molecular Trajectories of Infant Airway Immune Development and Allergic Disease Inception",
+      "titleUz": "Chaqaloqlarda burun epiteliyi transkriptomikasi allergik kasalliklar xavfini erta aniqlaydi",
+      "link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857468",
+      "source": "JAMA Pediatrics",
+      "sourceFull": "JAMA Pediatrics — Online First",
+      "pubDate": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "caption": "🩺 <b>Chaqaloqlarda burun epiteliyi transkriptomikasi allergik kasalliklar xavfini erta aniqlaydi</b>\n\nAstma va allergik kasalliklar goʻdaklikdagi burun epiteliyining immun va molekulyar oʻzgarishlaridan boshlanadi.\n\n🧬 Burun epiteliyida 7 ta klaster topildi; T2-high holat oʻsmirlikdagi atopik va vising fenotipiga mos keldi.\n👶 CANOE cohortida 402 chaqaloqning tugʻilishda, 4 va 12 oylikda burun epiteliy svablari (RNA-seq) tahlil qilindi.\n⚠️ Chala tugʻilish, kesarcha kesish va onadagi allergiya epiteliy immaturligi hamda T2 yoʻli bilan bogʻliq boʻldi.\n\n💡 <b>Amaliyotga:</b> Muddatida tugʻilish va tabiiy tugʻruq chaqaloq nafas yoʻllari immuniteti yetilishini taʼminlab, erta allergik kasalliklar initsiasiyasi xavfini kamaytiradi.\n\n📚 <b>Manba:</b> JAMA Pediatrics — Online First · 14-dekabr 2026\n🔗 <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/2857468\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAIChWshNhCOmdDCcHKwQicGH20wiFWcAAJcLmsbt94ISSXkbM9WdKLyAQADAgADeQADPQQ",
+      "adminMessageId": 645
     }
   ]
 }
