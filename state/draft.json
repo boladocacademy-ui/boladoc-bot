@@ -1,6 +1,35 @@
 {
-  "draftId": "2026-12-17-2301",
-  "createdAt": "2026-12-16T23:08:57.326Z",
-  "status": "failed",
-  "options": []
+  "draftId": "2026-12-18-2032",
+  "createdAt": "2026-12-17T20:39:37.081Z",
+  "status": "pending",
+  "options": [
+    {
+      "index": 0,
+      "label": "A",
+      "key": "pmid:43181383",
+      "title": "Infections After Recent Immunization In 42 to 90-Day-Old Infants: A Systematic Review and Meta-Analysis",
+      "titleUz": "Emlashdan keyingi isitmalash: chaqaloqlarda bakterial infeksiya xavfi nega past?",
+      "link": "https://doi.org/10.1542/peds.2026-077844",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "pubDate": "2026-12-14",
+      "caption": "🩺 <b>Emlashdan keyingi isitmalash: chaqaloqlarda bakterial infeksiya xavfi nega past?</b>\n\nEmlangandan soʻng isitmalayotgan 42-90 kunlik chaqaloqlarda invaziv bakterial infeksiya uchrash ehtimoli juda kam.\n\n🩸 Emlangan chaqaloqlarda 72 soatda invaziv bakterial infeksiya (IBI) 0,07%, emlanmagan chaqaloqlarda 1,43% boʻldi.\n📊 Meta-tahlil 30 ta tadqiqot va 42-90 kunlik 6917 nafar isitmalagan chaqaloq maʼlumotlarini qamrab oldi.\n🧪 Siydik yoʻllari infeksiyasi (UTI) 24 soatgacha 2,41%, 24-72 soat oraligʻida esa 10,09% holatda aniqlandi.\n\n💡 <b>Amaliyotga:</b> Emlashdan soʻng 24 soat ichida isitma chiqqan chaqaloqda IBI va UTI xavfi past, lekin 24-72 soat oraligʻida siydik tahlilini (UTI uchun) oʻtkazish tavsiya etiladi.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-077844\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICjWskR6i_txhdlOjIJhi1hna5XmLsAALmKGsb_YMhSVFOiObm9uTRAQADAgADeQADPQQ",
+      "adminMessageId": 653
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:42637551",
+      "title": "Medicines for children and young people who seek support around gender: a horizon scanning study of the emerging medicines pipeline",
+      "titleUz": "Gender disforiyasi bor bolalarda dori terapiyasi boʻyicha dalillar yetishmayapti",
+      "link": "https://doi.org/10.1136/archdischild-2025-329435",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-15",
+      "caption": "🩺 <b>Gender disforiyasi bor bolalarda dori terapiyasi boʻyicha dalillar yetishmayapti</b>\n\nGender inkongruentligi boʻlgan bolalarda gormonal terapiya xavfsizligi boʻyicha dalillar bazasi haligacha juda zaif.\n\n🔍 23 ta reyestrdagi 15 ta davom etayotgan tadqiqot gender disforiyasi terapiyasi boʻyicha yetarli yangi dalil bermaydi.\n📊 Tadqiqotlarning aksariyati (12/15) AQShda oʻsmirlarda oʻtkazilmoqda va jami 1073 nafar bemorni qamrab oladi.\n⚠️ Uslubiy kamchiliklar yuqori: 8/15 tadqiqotda nazorat guruhi, 11/15 da randomizatsiya va 12/15 da niqoblash yoʻq.\n\n💡 <b>Amaliyotga:</b> Mavjud klinik sinovlar uslubiy kamchiliklar sababli samaradorlik va xavfsizlik savollariga toʻliq javob bera olmaydi, shuning uchun qatʼiy nazoratli yangi RCTlar zarur.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 15-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2025-329435\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICjmskSIjXLd0Sv-9HkHn9UT68D-PmAALqKGsb_YMhST_hFXMbg62_AQADAgADeQADPQQ",
+      "adminMessageId": 654
+    }
+  ]
 }
