@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43003124",
+      "title": "Weight Estimation and Dose Calculation in Resuscitation: A Systematic Review and Meta-Analysis",
+      "titleUz": "Pediatrik reanimatsiyada vaznni aniqlash: PAWPER tasmasi Broselowʼdan samaraliroq",
+      "link": "https://doi.org/10.1542/peds.2026-078217",
+      "source": "AAP",
+      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "pubDate": "2026-12-01",
+      "caption": "🩺 <b>Pediatrik reanimatsiyada vaznni aniqlash: PAWPER tasmasi Broselowʼdan samaraliroq</b>\n\nBolalar reanimatsiyasida dori dozasini notoʻgʻri hisoblash jiddiy asoratlarga olib kelishi mumkin.\n\n📏 PAWPER tasmasi vaznni 10% aniqlikda oʻlchashda Broselowʼdan 2.48 baravar ustun chiqdi (OR 2.48; 95% CI 2.04-3.02).\n📊 Meta-analizga 250 ta tadqiqot kiritildi, shulardan 9 tasi shoshilinch reanimatsiyadagi bolalarda oʻtkazilgan.\n⚠️ Yoshga asoslangan barcha formulalar aniqsiz boʻlib chiqdi va vaznni toʻgʻri topish koʻrsatkichi 50% dan past boʻldi.\n\n💡 <b>Amaliyotga:</b> Bolalar reanimatsiyasida dori dozasini adashmay hisoblash uchun tana tuzilishini hisobga oluvchi PAWPER tasmasini qoʻllash tavsiya etiladi.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-078217\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAIClmsm4CFdP23TJUkvOgjCr4knGbtkAAJ9O2sbwhE4STikTx7GLeShAQADAgADeQADPQQ",
+      "adminMessageId": 662,
+      "draftId": "2026-12-20-1948"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43147540",
+      "title": "Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial",
+      "titleUz": "Yonbosh yotqizish operatsiyadan keyingi gipoksemiya xavfini 3 baravarga kamaytirdi",
+      "link": "https://doi.org/10.1001/jamapediatrics.2026.5869",
+      "source": "JAMA Pediatrics",
+      "sourceFull": "JAMA Pediatrics",
+      "pubDate": "2026-12-07",
+      "caption": "🩺 <b>Yonbosh yotqizish operatsiyadan keyingi gipoksemiya xavfini 3 baravarga kamaytirdi</b>\n\nNarkozdan keyin bolalarda uchraydigan gipoksemiya va nafas asoratlarining oldini oddiy pozitsiya oʻzgarishi bilan olish mumkin.\n\n🫁 Postanesteziya parvarishlash boʻlimida (PACU) yonbosh yotqizish gipoksemiya xavfini 13,2% dan 4,1% ga tushirdi (aRR 0,31).\n👶 Sinov bir kunlik operatsiya qilingan 1-12 yoshli 1264 nafar bolada 14 ta shifoxonada randomizatsiyalangan holda oʻtdi.\n🚨 Yonbosh yotqizish nafas yoʻllarini shoshilinch qutqarish muolajalari xavfini ham 3,2% dan 0,6% ga kamaytirdi.\n\n💡 <b>Amaliyotga:</b> Bolalarni operatsiyadan keyin yonbosh yotqizish qoʻshimcha xarajatsiz gipoksemiya va nafas asoratlari xavfini kamaytiradigan samarali usuldir.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 7-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5869\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICl2sm4JDNWTbW6xX3AutFPRpdyDkFAAKDO2sbwhE4SfHm33oxoWSTAQADAgADeQADPQQ",
+      "adminMessageId": 663,
+      "draftId": "2026-12-20-1948"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:43160319",
       "title": "Context Factors Associated With Suspected Intercepted Prescribing Errors in Hospitalized Children",
       "titleUz": "Bolalar shifoxonasida dori dozasini adashtirish xavfi qachon oshadi?",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAICBmr6HbefocFDe7WnL6ZqC8vmIlgWAAIzHWsb0OfRSwaxn80Qe_EdAQADAgADeQADPQQ",
       "adminMessageId": 518,
       "draftId": "2026-11-16-2100"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:43023970",
-      "title": "Attention-Deficit/Hyperactivity Disorder Accommodations, Behavior Therapy, and Stimulant Medication: A Randomized Clinical Trial",
-      "titleUz": "ADHD da metilfenidat va xulq-atvor terapiyasi oʻquv unumdorligini oshiradi",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.5973",
-      "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-11-13",
-      "caption": "🩺 <b>ADHD da metilfenidat va xulq-atvor terapiyasi oʻquv unumdorligini oshiradi</b>\n\nADHD bor bolalarda faqat akademik yengilliklar yetarlimi yoki medikamentoz davo va terapiya shartmi?\n\n💊 Metilfenidat platseboga qaraganda topshiriqlar unumdorligini 22% ga va viktorina ballini 3.9 ga oshirdi.\n📊 Diqqat yetishmovchiligi va giperaktivlik sindromi (ADHD) boʻlgan 235 nafar bola kesishuvchi RCT da qatnashdi.\n🏫 Stimulyator va xulq-atvor terapiyasi sinfda qoidalar buzilishini sezilarli darajada kamaytirdi.\n\n💡 <b>Amaliyotga:</b> ADHD da faqat oʻquv sharoitini oʻzgartirish yetarsiz; metilfenidat (0.3 mg/kg) va xulq-atvor terapiyasi kombinatsiyasi koʻproq samara beradi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 13-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5973\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICAWr4x5dpDGSvgspo-MbzG-o6e_NlAALjJWsbi1PIS8h8ImUKfj7mAQADAgADeQADPQQ",
-      "adminMessageId": 513,
-      "draftId": "2026-11-15-2041"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:43003928",
-      "title": "Clinical recommendations for the inpatient management of lower respiratory tract infections in children and adolescents with severe neurological impairment in Germany-2026 Update",
-      "titleUz": "Ogʻir nevrologik buzilishlari bor bolalarda LRTI davolash: 2026-yil tavsiyalari",
-      "link": "https://doi.org/10.1007/s00431-026-07482-5",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-11-09",
-      "caption": "🩺 <b>Ogʻir nevrologik buzilishlari bor bolalarda LRTI davolash: 2026-yil tavsiyalari</b>\n\nOgʻir nevrologik buzilishi (severe neurological impairment, SNI) bor bolalarda asossiz keng qamrovli antibiotik qoʻllash xavflidir.\n\n💡 Quyi nafas yoʻllari infektsiyasida (LRTI) aminopenitsillin va beta-laktamaza ingibitori birinchi tanlov hisoblanadi.\n💧 Simptomatik parvarishda gidratatsiya, kislorod, sekretsiya va yoʻtal evakuatsiyasini taʼminlash muhim oʻrin tutadi.\n🛡️ Piperatsillin-tazobaktam faqat yuqori xavfli va chidamli patogenlar aniqlangan bolalarga zaxira qilib saqlanadi.\n\n💡 <b>Amaliyotga:</b> SNI boʻlgan bolalarda antibiotiklarni darhol zaxira guruhidan boshlamay, xavf darajasiga koʻra va simptomatik parvarish bilan birga qoʻllang.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 9-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07482-5\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICAmr4x6lmoDD68aN7TQ7353evcojaAALkJWsbi1PIS46Lcnq51BrgAQADAgADeQADPQQ",
-      "adminMessageId": 514,
-      "draftId": "2026-11-15-2041"
     }
   ]
 }
