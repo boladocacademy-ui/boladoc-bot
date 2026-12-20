@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-20-1948",
-  "createdAt": "2026-12-19T19:52:48.602Z",
+  "draftId": "2026-12-21-1959",
+  "createdAt": "2026-12-20T20:05:45.250Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43003124",
-      "title": "Weight Estimation and Dose Calculation in Resuscitation: A Systematic Review and Meta-Analysis",
-      "titleUz": "Pediatrik reanimatsiyada vaznni aniqlash: PAWPER tasmasi Broselowʼdan samaraliroq",
-      "link": "https://doi.org/10.1542/peds.2026-078217",
-      "source": "AAP",
-      "sourceFull": "American Academy of Pediatrics — Pediatrics",
-      "pubDate": "2026-12-01",
-      "caption": "🩺 <b>Pediatrik reanimatsiyada vaznni aniqlash: PAWPER tasmasi Broselowʼdan samaraliroq</b>\n\nBolalar reanimatsiyasida dori dozasini notoʻgʻri hisoblash jiddiy asoratlarga olib kelishi mumkin.\n\n📏 PAWPER tasmasi vaznni 10% aniqlikda oʻlchashda Broselowʼdan 2.48 baravar ustun chiqdi (OR 2.48; 95% CI 2.04-3.02).\n📊 Meta-analizga 250 ta tadqiqot kiritildi, shulardan 9 tasi shoshilinch reanimatsiyadagi bolalarda oʻtkazilgan.\n⚠️ Yoshga asoslangan barcha formulalar aniqsiz boʻlib chiqdi va vaznni toʻgʻri topish koʻrsatkichi 50% dan past boʻldi.\n\n💡 <b>Amaliyotga:</b> Bolalar reanimatsiyasida dori dozasini adashmay hisoblash uchun tana tuzilishini hisobga oluvchi PAWPER tasmasini qoʻllash tavsiya etiladi.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 1-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-078217\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAIClmsm4CFdP23TJUkvOgjCr4knGbtkAAJ9O2sbwhE4STikTx7GLeShAQADAgADeQADPQQ",
-      "adminMessageId": 662
+      "key": "pmid:42595474",
+      "title": "Trends in neonatal mortality and morbidity at a tertiary centre over four decades: a cohort study",
+      "titleUz": "40 yillik tahlil: juda kam vaznli chaqaloqlar yashovchanligi 52% dan 79% ga oshdi",
+      "link": "https://doi.org/10.1136/archdischild-2026-330531",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-15",
+      "caption": "🩺 <b>40 yillik tahlil: juda kam vaznli chaqaloqlar yashovchanligi 52% dan 79% ga oshdi</b>\n\nNeonatal parvarish va infeksiya nazorati resursi cheklangan sharoitda ham chala tugʻilgan chaqaloqlar umrini uzaytiradi.\n\n📉 Juda kam vaznli chaqaloqlar (very low birthweight, VLBW) yashovchanligi 52% dan 79% ga oshdi, RDS 12,5% ga tushdi.\n🏥 40 yillik (1983–2023) kohort tadqiqotida 80 208 nafar yangi tugʻilgan chaqaloqning klinik natijalari qiyoslandi.\n🦠 Kulturada tasdiqlangan sepsis 0,7% ga tushdi, ogʻir intraventrikulyar qon quyilishi (IVH) 4,7% dan 1,1% ga kamaydi.\n\n💡 <b>Amaliyotga:</b> Antenatal parvarish, infeksiya nazorati va VLBW chaqaloqlarni intensiv qoʻllab-quvvatlash chala tugʻilgan bolalar yashovchanligining asosiy omilidir.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 15-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330531\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICmmsoNAe9nDKpZsDy6ph6d3YXotkpAAI2KGsbasRASROVg6ckPZ29AQADAgADeQADPQQ",
+      "adminMessageId": 666
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43147540",
-      "title": "Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial",
-      "titleUz": "Yonbosh yotqizish operatsiyadan keyingi gipoksemiya xavfini 3 baravarga kamaytirdi",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.5869",
-      "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-12-07",
-      "caption": "🩺 <b>Yonbosh yotqizish operatsiyadan keyingi gipoksemiya xavfini 3 baravarga kamaytirdi</b>\n\nNarkozdan keyin bolalarda uchraydigan gipoksemiya va nafas asoratlarining oldini oddiy pozitsiya oʻzgarishi bilan olish mumkin.\n\n🫁 Postanesteziya parvarishlash boʻlimida (PACU) yonbosh yotqizish gipoksemiya xavfini 13,2% dan 4,1% ga tushirdi (aRR 0,31).\n👶 Sinov bir kunlik operatsiya qilingan 1-12 yoshli 1264 nafar bolada 14 ta shifoxonada randomizatsiyalangan holda oʻtdi.\n🚨 Yonbosh yotqizish nafas yoʻllarini shoshilinch qutqarish muolajalari xavfini ham 3,2% dan 0,6% ga kamaytirdi.\n\n💡 <b>Amaliyotga:</b> Bolalarni operatsiyadan keyin yonbosh yotqizish qoʻshimcha xarajatsiz gipoksemiya va nafas asoratlari xavfini kamaytiradigan samarali usuldir.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 7-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5869\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICl2sm4JDNWTbW6xX3AutFPRpdyDkFAAKDO2sbwhE4SfHm33oxoWSTAQADAgADeQADPQQ",
-      "adminMessageId": 663
+      "key": "pmid:43172392",
+      "title": "The Pediatric Infectious Diseases Workforce in Crisis: Staffing, Compensation, and the Fellowship Pipeline",
+      "titleUz": "Bolalar infeksionistlari inqirozi: 62% markazlarda kadrlar yetishmovchiligi bor",
+      "link": "https://doi.org/10.1016/j.jpeds.2026.115426",
+      "source": "J Pediatrics",
+      "sourceFull": "The Journal of Pediatrics",
+      "pubDate": "2026-12-11",
+      "caption": "🩺 <b>Bolalar infeksionistlari inqirozi: 62% markazlarda kadrlar yetishmovchiligi bor</b>\n\nBolalar infeksion kasalliklari xizmatida ortiqcha yuklama va past maosh jiddiy kadrlar inqirozini keltirib chiqarmoqda.\n\n📉 Markazlarning 62%ida kadrlar yetishmovchiligi kuzatilgan, 34,5%ida esa joriy klinik stavkalar (cFTE) toʻliq emas.\n👥 AQSH va Kanadadagi 119 ta bolalar infeksion kasalliklari boʻlimlari rahbarlari tahlil qilindi.\n⚠️ Boʻlimlarning yarmidan kamida zaxira tizimi bor, past oylik va ordinatorlar kamligi asosiy muammo boʻlib qolmoqda.\n\n💡 <b>Amaliyotga:</b> Bolalar infeksionistlarini saqlab qolish uchun klinik yuklamani meʼyorlashtirish, munosib maosh belgilash va yangi kadrlarni erta bosqichdan jalb qilish talab etiladi.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 11-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115426\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICm2soNRkH_MzYhTyvhPGA8mU_11XQAAI7KGsbasRASUfe04nsKzy_AQADAgADeQADPQQ",
+      "adminMessageId": 667
     }
   ]
 }
