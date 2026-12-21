@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-21-1959",
-  "createdAt": "2026-12-20T20:05:45.250Z",
+  "draftId": "2026-12-22-2259",
+  "createdAt": "2026-12-21T23:03:01.293Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:42595474",
-      "title": "Trends in neonatal mortality and morbidity at a tertiary centre over four decades: a cohort study",
-      "titleUz": "40 yillik tahlil: juda kam vaznli chaqaloqlar yashovchanligi 52% dan 79% ga oshdi",
-      "link": "https://doi.org/10.1136/archdischild-2026-330531",
-      "source": "Arch Dis Child",
-      "sourceFull": "Archives of Disease in Childhood — BMJ",
-      "pubDate": "2026-12-15",
-      "caption": "🩺 <b>40 yillik tahlil: juda kam vaznli chaqaloqlar yashovchanligi 52% dan 79% ga oshdi</b>\n\nNeonatal parvarish va infeksiya nazorati resursi cheklangan sharoitda ham chala tugʻilgan chaqaloqlar umrini uzaytiradi.\n\n📉 Juda kam vaznli chaqaloqlar (very low birthweight, VLBW) yashovchanligi 52% dan 79% ga oshdi, RDS 12,5% ga tushdi.\n🏥 40 yillik (1983–2023) kohort tadqiqotida 80 208 nafar yangi tugʻilgan chaqaloqning klinik natijalari qiyoslandi.\n🦠 Kulturada tasdiqlangan sepsis 0,7% ga tushdi, ogʻir intraventrikulyar qon quyilishi (IVH) 4,7% dan 1,1% ga kamaydi.\n\n💡 <b>Amaliyotga:</b> Antenatal parvarish, infeksiya nazorati va VLBW chaqaloqlarni intensiv qoʻllab-quvvatlash chala tugʻilgan bolalar yashovchanligining asosiy omilidir.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 15-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330531\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICmmsoNAe9nDKpZsDy6ph6d3YXotkpAAI2KGsbasRASROVg6ckPZ29AQADAgADeQADPQQ",
-      "adminMessageId": 666
+      "key": "pmid:43216682",
+      "title": "Beyond a Checkbox: Pediatric Sickle Cell Trait Documentation & Communication-A Mixed-Method Study",
+      "titleUz": "Oʻroqsimon hujayrali kasallik belgisini (SCT) muloqot qilishdagi toʻsiqlar",
+      "link": "https://doi.org/10.1016/j.acap.2026.103786",
+      "source": "Academic Pediatrics",
+      "sourceFull": "Academic Pediatrics",
+      "pubDate": "2026-12-19",
+      "caption": "🩺 <b>Oʻroqsimon hujayrali kasallik belgisini (SCT) muloqot qilishdagi toʻsiqlar</b>\n\nChaqaloqlikdan soʻng oʻroqsimon hujayrali kasallik belgisi (sickle cell trait, SCT) haqida axborot berish uzilib qolmoqda.\n\n📌 Shifokorlar chaqaloqlikda SCT haqida aytsa-da, keyinchalik bu maqomni kamdan-kam hujjatlashtiradi va muhokama qiladi.\n👥 43 ta birinchi boʻgʻin pediatriya boʻlimidagi 78 nafar shifokor soʻrovnomada va 15 nafari suhbatda qatnashdi.\n⚠️ Asosiy toʻsiqlar — natijalarni topish qiyinligi, vaqt tanqisligi va irsiyat boʻyicha ishonch yetishmasligidir.\n\n💡 <b>Amaliyotga:</b> Elektron tibbiy yozuvlar (EHR) eslatmalari va ota-onalar uchun materiallar pediatriyada SCT boʻyicha muloqotni standartlashtirishga yordam beradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 19-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103786\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICnmspr2jVWxHKkKNAyFJe5pgfWK-3AAIWKmsbasRISXW-GJ00TrQGAQADAgADeQADPQQ",
+      "adminMessageId": 670
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43172392",
-      "title": "The Pediatric Infectious Diseases Workforce in Crisis: Staffing, Compensation, and the Fellowship Pipeline",
-      "titleUz": "Bolalar infeksionistlari inqirozi: 62% markazlarda kadrlar yetishmovchiligi bor",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115426",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
-      "pubDate": "2026-12-11",
-      "caption": "🩺 <b>Bolalar infeksionistlari inqirozi: 62% markazlarda kadrlar yetishmovchiligi bor</b>\n\nBolalar infeksion kasalliklari xizmatida ortiqcha yuklama va past maosh jiddiy kadrlar inqirozini keltirib chiqarmoqda.\n\n📉 Markazlarning 62%ida kadrlar yetishmovchiligi kuzatilgan, 34,5%ida esa joriy klinik stavkalar (cFTE) toʻliq emas.\n👥 AQSH va Kanadadagi 119 ta bolalar infeksion kasalliklari boʻlimlari rahbarlari tahlil qilindi.\n⚠️ Boʻlimlarning yarmidan kamida zaxira tizimi bor, past oylik va ordinatorlar kamligi asosiy muammo boʻlib qolmoqda.\n\n💡 <b>Amaliyotga:</b> Bolalar infeksionistlarini saqlab qolish uchun klinik yuklamani meʼyorlashtirish, munosib maosh belgilash va yangi kadrlarni erta bosqichdan jalb qilish talab etiladi.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 11-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115426\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICm2soNRkH_MzYhTyvhPGA8mU_11XQAAI7KGsbasRASUfe04nsKzy_AQADAgADeQADPQQ",
-      "adminMessageId": 667
+      "key": "pmid:43204460",
+      "title": "Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider - New York City, 2024",
+      "titleUz": "Tibbiyot xodimi tomonidan dorilarning oʻzlashtirilishi Gepatit C epidemiyasiga olib keldi",
+      "link": "https://doi.org/10.15585/mmwr.mm7549a1",
+      "source": "CDC MMWR",
+      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
+      "pubDate": "2026-12-17",
+      "caption": "🩺 <b>Tibbiyot xodimi tomonidan dorilarning oʻzlashtirilishi Gepatit C epidemiyasiga olib keldi</b>\n\nTibbiyot muassasalarida inʼeksion preparatlarni noqonuniy oʻzlashtirish bemorlarga xavfli infeksiyalar yuqishiga sabab boʻlishi mumkin.\n\n🚨 Shunli muolaja olgan 26 nafar bemordan 22 tasida (85%) Gepatit C (hepatitis C virus, HCV) infeksiyasi aniqlandi.\n🔬 CDC ning GHOST tizimidagi tahlil 17 nafar bemordagi virus shtammlari genetik jihatdan bir xil ekanini koʻrsatdi.\n💉 Epidemiya Nyu-Yorkdagi klinikada oʻtkir HCV bilan ogʻrigan xodimning inʼeksion dorilarni oʻgʻirlashi ortidan kelib chiqqan.\n\n💡 <b>Amaliyotga:</b> Dori vositalarining noqonuniy aylanishi boʻyicha tezkor idoralararo xabardor qilish tizimi infeksiya tarqalishini oʻz vaqtida toʻxtatishga yordam beradi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 17-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7549a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICoWspsCVJuJHj4Y0aLa2Xjys2Jc4RAAIXKmsbasRISaCAzgVINkSAAQADAgADeQADPQQ",
+      "adminMessageId": 673
     }
   ]
 }
