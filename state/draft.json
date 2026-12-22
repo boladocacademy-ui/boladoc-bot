@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-22-2259",
-  "createdAt": "2026-12-21T23:03:01.293Z",
+  "draftId": "2026-12-23-2125",
+  "createdAt": "2026-12-22T21:26:45.558Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43216682",
-      "title": "Beyond a Checkbox: Pediatric Sickle Cell Trait Documentation & Communication-A Mixed-Method Study",
-      "titleUz": "Oʻroqsimon hujayrali kasallik belgisini (SCT) muloqot qilishdagi toʻsiqlar",
-      "link": "https://doi.org/10.1016/j.acap.2026.103786",
+      "key": "pmid:43223447",
+      "title": "Persistent Impact of Adverse Childhood Experiences on School Readiness in U.S. Preschoolers Despite Intervenable Factors.",
+      "titleUz": "ACEs va maktabga tayyorlik: turmush tarzi ruhiy jarohat oqibatlarini toʻliq yopa olmaydi",
+      "link": "https://doi.org/10.1016/j.acap.2026.103779",
       "source": "Academic Pediatrics",
       "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-12-19",
-      "caption": "🩺 <b>Oʻroqsimon hujayrali kasallik belgisini (SCT) muloqot qilishdagi toʻsiqlar</b>\n\nChaqaloqlikdan soʻng oʻroqsimon hujayrali kasallik belgisi (sickle cell trait, SCT) haqida axborot berish uzilib qolmoqda.\n\n📌 Shifokorlar chaqaloqlikda SCT haqida aytsa-da, keyinchalik bu maqomni kamdan-kam hujjatlashtiradi va muhokama qiladi.\n👥 43 ta birinchi boʻgʻin pediatriya boʻlimidagi 78 nafar shifokor soʻrovnomada va 15 nafari suhbatda qatnashdi.\n⚠️ Asosiy toʻsiqlar — natijalarni topish qiyinligi, vaqt tanqisligi va irsiyat boʻyicha ishonch yetishmasligidir.\n\n💡 <b>Amaliyotga:</b> Elektron tibbiy yozuvlar (EHR) eslatmalari va ota-onalar uchun materiallar pediatriyada SCT boʻyicha muloqotni standartlashtirishga yordam beradi.\n\n📚 <b>Manba:</b> Academic Pediatrics · 19-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103786\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICnmspr2jVWxHKkKNAyFJe5pgfWK-3AAIWKmsbasRISXW-GJ00TrQGAQADAgADeQADPQQ",
-      "adminMessageId": 670
+      "pubDate": "2026-12-21",
+      "caption": "🩺 <b>ACEs va maktabga tayyorlik: turmush tarzi ruhiy jarohat oqibatlarini toʻliq yopa olmaydi</b>\n\nBolalikdagi salbiy tajribalar (adverse childhood experiences, ACEs) oqibatini oddiy turmush tarzini toʻgʻrilash bilan yopa olmaysiz.\n\n📊 4 va undan ortiq ACEs boʻlgan bolalarda maktabga tayyor emaslik xavfi 3,44 baravar yuqori boʻldi (AOR 3,44).\n👥 2022-2023-yillar NSCH soʻrovnomasida 3-5 yoshli 22 473 nafar maktabgacha yoshdagi bola maʼlumotlari tahlil qilindi.\n🛌 Ekran vaqti, uyqu va mutolaa kabi omillar ACEsʼning salbiy taʼsirini yetarlicha neytrallay olmadi.\n\n💡 <b>Amaliyotga:</b> Shifokorlar faqat turmush tarzini oʻzgartirish bilan cheklanmay, bolalarda ACEs omillarini barvaqt aniqlashi va kompleks psixologik yordam koʻrsatishi zarur.\n\n📚 <b>Manba:</b> Academic Pediatrics · 21-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103779\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICpGsq6vs7y5bzrPCmXEaehdnSDExVAAKWI2sb4dVZSU3JdrNmHy-IAQADAgADeQADPQQ",
+      "adminMessageId": 676
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43204460",
-      "title": "Hepatitis C Outbreak Associated with Injectable Drug Diversion by an Infected Health Care Provider - New York City, 2024",
-      "titleUz": "Tibbiyot xodimi tomonidan dorilarning oʻzlashtirilishi Gepatit C epidemiyasiga olib keldi",
-      "link": "https://doi.org/10.15585/mmwr.mm7549a1",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
-      "pubDate": "2026-12-17",
-      "caption": "🩺 <b>Tibbiyot xodimi tomonidan dorilarning oʻzlashtirilishi Gepatit C epidemiyasiga olib keldi</b>\n\nTibbiyot muassasalarida inʼeksion preparatlarni noqonuniy oʻzlashtirish bemorlarga xavfli infeksiyalar yuqishiga sabab boʻlishi mumkin.\n\n🚨 Shunli muolaja olgan 26 nafar bemordan 22 tasida (85%) Gepatit C (hepatitis C virus, HCV) infeksiyasi aniqlandi.\n🔬 CDC ning GHOST tizimidagi tahlil 17 nafar bemordagi virus shtammlari genetik jihatdan bir xil ekanini koʻrsatdi.\n💉 Epidemiya Nyu-Yorkdagi klinikada oʻtkir HCV bilan ogʻrigan xodimning inʼeksion dorilarni oʻgʻirlashi ortidan kelib chiqqan.\n\n💡 <b>Amaliyotga:</b> Dori vositalarining noqonuniy aylanishi boʻyicha tezkor idoralararo xabardor qilish tizimi infeksiya tarqalishini oʻz vaqtida toʻxtatishga yordam beradi.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 17-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7549a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICoWspsCVJuJHj4Y0aLa2Xjys2Jc4RAAIXKmsbasRISaCAzgVINkSAAQADAgADeQADPQQ",
-      "adminMessageId": 673
+      "key": "pmid:43218048",
+      "title": "Outcomes and Classifiers in Pediatric Bacteremia: A Multicenter Analysis",
+      "titleUz": "3-36 oylik bolalarda bakteriyemiya asoratlari xavfini nima koʻrsatadi?",
+      "link": "https://doi.org/10.1542/hpeds.2026-009606",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
+      "pubDate": "2026-12-21",
+      "caption": "🩺 <b>3-36 oylik bolalarda bakteriyemiya asoratlari xavfini nima koʻrsatadi?</b>\n\nBakteriyemiyasi bor kichik yoshdagi bolalarda ogʻir asoratlar xavfini ilk koʻrik va S-reaktiv oqsil aniqlab beradi.\n\n🦠 3-36 oylik 619 ta bakteriyemiyali bolaning 17.6%ida ogʻir asorat kuzatildi, yetakchi sababchi — S. pneumoniae (32.6%).\n🩺 Tinchlantiruvchi klinik koʻrik noxush oqibatlar xavfini keskin kamaytirdi (OR 0.15, 95% CI 0.10-0.20).\n🧪 Patologik lyumbal punktsiya (OR 1.79) va S-reaktiv oqsil (CRP) yuqoriligi noxush oqibatlar bilan bogʻliq boʻldi.\n\n💡 <b>Amaliyotga:</b> Emlashga qaramay S. pneumoniae asosiy qoʻzgʻatuvchi boʻlib qolmoqda. Xavfni baholashda birlamchi koʻrik, CRP koʻrsatkichi va orqa miya suyuqligi tahliliga tayaning.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 21-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009606\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICpWsq6xU45dZ8XtJbZVw6QC9gSRfWAAKXI2sb4dVZSfRl0RzMQ_Z-AQADAgADeQADPQQ",
+      "adminMessageId": 677
     }
   ]
 }
