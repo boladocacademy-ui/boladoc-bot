@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-25-2116",
-  "createdAt": "2026-12-24T21:19:56.649Z",
+  "draftId": "2026-12-26-2117",
+  "createdAt": "2026-12-25T21:19:59.079Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43234273",
-      "title": "Long-Term Atopic and Allergic Outcomes After Kawasaki Disease.",
-      "titleUz": "Kavasaki kasalligini oʻtkazgan bolalarda atopik kasalliklar xavfi ortadi",
-      "link": "https://doi.org/10.1016/j.jpeds.2026.115439",
-      "source": "J Pediatrics",
-      "sourceFull": "The Journal of Pediatrics",
-      "pubDate": "2026-12-23",
-      "caption": "🩺 <b>Kavasaki kasalligini oʻtkazgan bolalarda atopik kasalliklar xavfi ortadi</b>\n\nKavasaki kasalligi oʻtkazilganidan keyin bolalarni faqat yurak asoratlari boʻyicha kuzatish yetarli emasligi maʼlum boʻldi.\n\n📊 KD oʻtkazgan bolalarda atopik dermatit xavfi (AHR 1.67) va allergik rinit (AHR 1.48) sezilarli darajada yuqori boʻldi.\n🔍 Kavasaki kasalligi (Kawasaki disease, KD) boʻlgan 2 126 nafar bola 20 yil davomida kuzatildi.\n⏳ 2 yildan soʻng atopik dermatit va allergik rinit xavfi saqlanib qoldi, lekin astma boʻyicha farq yoʻqoldi.\n\n💡 <b>Amaliyotga:</b> Kavasaki kasalligini boshdan kechirgan bolalarni kuzatganda kardiologik dispanserizatsiya bilan birga atopik simptomlarni ham muntazam baholab borish lozim.\n\n📚 <b>Manba:</b> The Journal of Pediatrics · 23-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.jpeds.2026.115439\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICrGstjGkMtiXNZU_JY2roasVhcChHAAKgIGsbe2dxSWYQBRpURpHJAQADAgADeQADPQQ",
-      "adminMessageId": 684
+      "key": "pmid:42977490",
+      "title": "Recommendations for the use of semaglutide for the management of obesity in children and young people in England: expert consensus statements using a Delphi-like process",
+      "titleUz": "Oʻsmirlarda semaglutidni qoʻllash boʻyicha ilk milliy konsensus tavsiyalari",
+      "link": "https://doi.org/10.1136/archdischild-2026-330728",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-20",
+      "caption": "🩺 <b>Oʻsmirlarda semaglutidni qoʻllash boʻyicha ilk milliy konsensus tavsiyalari</b>\n\n12 yoshdan oshgan semizligi bor oʻsmirlarda semaglutidni xavfsiz va toʻgʻri qoʻllash boʻyicha yagona yoʻriqnoma ishlab chiqildi.\n\n🎯 Semaglutid oʻsmirlarga faqat kompleks turmush tarzi va psixologik yordam beruvchi mutaxassislar nazoratida beriladi.\n👥 10 ta markazdan 14 nafar mutaxassis shifokor 3 bosqichli Delphi usuli orqali koʻrsatmalarni kelishib oldi.\n📋 Hujjat dorini boshlash, monitoring qilish, toʻxtatish va kattalar xizmatiga oʻtkazish tartibini qamrab oladi.\n\n💡 <b>Amaliyotga:</b> Semaglutid semizligi bor oʻsmirlarga alohida emas, balki koʻptarmoqli mutaxassislar jamoasi va turmush tarzini oʻzgartirish dasturi bilan birga tayinlanishi kerak.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 20-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330728\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICsGsu3eHfbPvdAuvW05XXzHYJENsiAALPJmsb3xp4ScP_a6DlJWF5AQADAgADeQADPQQ",
+      "adminMessageId": 688
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43222190",
-      "title": "Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial",
-      "titleUz": "Pediatrik septik shokda S vitamini va gidrokortizon shok qaytishini tezlashtirmadi",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.5724",
+      "key": "2858014",
+      "title": "Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone",
+      "titleUz": "Pediatrik septik shokda S vitamini va gidrokortizon inotrop talabini kamaytirmaydi",
+      "link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858014",
       "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-12-21",
-      "caption": "🩺 <b>Pediatrik septik shokda S vitamini va gidrokortizon shok qaytishini tezlashtirmadi</b>\n\nPediatrik septik shokda steroidlar va S vitaminining samarasini baholash reanimatologlar uchun dolzarb muammo edi.\n\n🧪 Inotropdan xoli kunlar S vitamin+gidrokortizonda 5.2, faqat steroidda 5.3, standart guruhda 4.9 kun boʻldi.\n📊 Tadqiqot 4 davlatning 15 ta bolalar intensiv terapiya boʻlimida (PICU) 386 nafar bolada oʻtkazildi.\n⚠️ S vitamini va gidrokortizon olgan bolalarda gipernatriyemiya koʻproq (18.8%) kuzatildi.\n\n💡 <b>Amaliyotga:</b> Guruhlar orasida statistik ishonchli farq topilmadi (P&gt;0.05). S vitamini va gidrokortizon kombinatsiyasi rutin amaliyotni oʻzgartirmaydi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 21-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.5724\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICrWstjHxDJGY3WzSi-BwjfDvUvhf6AAKiIGsbe2dxSYKpjQNDkga0AQADAgADeQADPQQ",
-      "adminMessageId": 685
+      "sourceFull": "JAMA Pediatrics — Online First",
+      "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "caption": "🩺 <b>Pediatrik septik shokda S vitamini va gidrokortizon inotrop talabini kamaytirmaydi</b>\n\nSeptik shokdagi bolalarda inotrop dori vositalarini erta toʻxtatish uchun S vitamini va gidrokortizon ishlatish foydalimi?\n\n🩺 Kombinatsiya (5.2 kun) va gidrokortizon guruhida (5.3 kun) inotropsiz kunlar standart davodan (4.9 kun) farq qilmadi.\n🧪 4 mamlakat reanimatsiyasida septik shok boʻlgan 386 nafar bolada 3 xil davolash usuli taqqoslandi.\n⚠️ 28 kunlik oʻlimda farq chiqmadi, lekin kombinatsiya olgan bolalarda gipernatriyemiya koʻproq uchradi (18.8%).\n\n💡 <b>Amaliyotga:</b> Septik shokda S vitamini va gidrokortizonni rutin qoʻllash inotrop talabini kamaytirmaydi va gipernatriyemiya xavfini oshiradi. Shuning uchun amaliyotga kiritish tavsiya etilmaydi.\n\n📚 <b>Manba:</b> JAMA Pediatrics — Online First · 21-dekabr 2026\n🔗 <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858014\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICsWsu3f7WfmqglBk9K2JKH-3_it2BAALRJmsb3xp4STDs1TpHqLMdAQADAgADeQADPQQ",
+      "adminMessageId": 689
     }
   ]
 }
