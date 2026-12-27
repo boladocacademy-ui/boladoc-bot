@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43181532",
+      "title": "Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis",
+      "titleUz": "Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi",
+      "link": "https://doi.org/10.1007/s00431-026-07716-6",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-12-14",
+      "caption": "🩺 <b>Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi</b>\n\nAstma va xushtakli nafas boʻlgan bolalarda speyser turini oʻzgartirish davolash natijalariga qanchalik taʼsir qiladi?\n\n💨 Speyserlar dizayni FEV1 koʻrsatkichida sezilarli farq qilmadi: FEV1 oʻzgarishi farqi bor-yoʻgʻi 0.71% boʻldi (95% CI -1.57–3.00).\n📊 Meta-tahlilga 1182 nafar bolani qamrab olgan 14 ta sinov kiritilib, qoʻlbola va tijorat speyserlari taqqoslandi.\n🏥 Oʻtkir xushtakli nafasli kichik yoshli bolalardagi 1 ta sinovda yuqori doza beruvchi kamera gospitalizatsiyani kamaytirdi.\n\n💡 <b>Amaliyotga:</b> Hozirgi dalillar muayyan speyser dizaynining ustunligini koʻrsatmaydi. Amaliyotda mavjud standart speyserlar va inhalatsiya texnikasiga eʼtibor qaratish kifoya qiladi.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07716-6\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICuGsxd0QWGe7Wkp8166dXn6fLzGR2AALaLWsbmLWISUz2we6P9HyXAQADAgADeQADPQQ",
+      "adminMessageId": 696,
+      "draftId": "2026-12-28-2038"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43181382",
+      "title": "Improving Sensitivity of Neonatal Abstinence Syndrome Case Ascertainment, 2020-2022",
+      "titleUz": "NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi",
+      "link": "https://doi.org/10.1542/hpeds.2026-009632",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
+      "pubDate": "2026-12-14",
+      "caption": "🩺 <b>NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi</b>\n\nChaqaloqlarda neonatal abstinensiya sindromini (neonatal abstinence syndrome, NAS) aniqlashda faqat ICD-10 kodlari kamlik qiladi.\n\n📊 Onaning homiladorlikdagi moddalar qabul tarixi ICD-10 kodiga qoʻshilganda, NAS aniqlanishi 92% ga yetdi.\n👥 2020–2022-yillarda AQShning 4 ta hududidagi chaqaloqlarning davlat nazorati (surveillance) maʼlumotlari tahlil qilindi.\n🔍 Odatdagi ICD-10-CM kodlari NAS holatlarining bor-yoʻgʻi 72% ini, asosiy tashxis esa 78% ini qamrab olgan.\n\n💡 <b>Amaliyotga:</b> NAS holatlarini oʻtkazib yubormaslik uchun faqat ICD-10 kodlariga tayanmay, onaning opioid va barbituratlar anamnezini ham nazorat tizimiga kiritish lozim.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009632\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICuWsxd1lwnHAYfs8i2a8nbV7vdv1tAALbLWsbmLWISaOC-dS5EiItAQADAgADeQADPQQ",
+      "adminMessageId": 697,
+      "draftId": "2026-12-28-2038"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:42951352",
       "title": "Cortisol under pressure: can we improve hydrocortisone stress dosing in illness, surgery and psychological stress in children with adrenal insufficiency?",
       "titleUz": "Buyrak usti bezi yetishmovchiligida gidrokortizon dozasini oshirish muammosi",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAICOGsGLlc8Zg0skb0gZ_gdFklC2P5pAAJhGWsbHKo5SOaiETBaPb8fAQADAgADeQADPQQ",
       "adminMessageId": 568,
       "draftId": "2026-11-25-0038"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:43068707",
-      "title": "Standards to Support Healthy Sleep for Pediatric Inpatients and Their Families: A Delphi Survey.",
-      "titleUz": "Statsionardagi bolalar uyqusi boʻyicha 5 ta xalqaro standart tasdiqlandi",
-      "link": "https://doi.org/10.1542/hpeds.2026-009282",
-      "source": "Hospital Pediatrics",
-      "sourceFull": "Hospital Pediatrics — AAP",
-      "pubDate": "2026-11-23",
-      "caption": "🩺 <b>Statsionardagi bolalar uyqusi boʻyicha 5 ta xalqaro standart tasdiqlandi</b>\n\nKasalxonadagi shovqin va tartibsiz rejim bemor bolalarning tuzalishiga hamda ota-onalarning koʻmagiga salbiy taʼsir koʻrsatadi.\n\nEkspertlar stasionarlarda bolalar uyqusini yaxshilash boʻyicha 5 ta asosiy standartni 96% kelishuv bilan tasdiqladi.\nXalqaro pediatr-uyqushunoslar assotsiatsiyasi (IPSA) vakillari 3 bosqichli Delphi soʻrovini yakunladi.\nStandartlar sirkad maromlarni ragʻbatlantirish, muhitni moslash va ota-onalarni qoʻllab-quvvatlashni oʻz ichiga oladi.\n\n💡 <b>Amaliyotga:</b> Kasalxonalarda tungi shovqinni kamaytirish va sirkad maromlarni saqlash orqali bemor bolalarning tuzalishini tezlashtirish mumkin.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 23-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009282\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICM2sE_GEQVonjWNB0geIZ9g5ZYetJAAJ3GmsbWM8pSOBS4Ml-WlrnAQADAgADeQADPQQ",
-      "adminMessageId": 563,
-      "draftId": "2026-11-24-0253"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:43068797",
-      "title": "Characterizing experiences with interpersonal bias among caregivers of children in the ECHO Cohort.",
-      "titleUz": "Bolali onalarning 66 foizi kamsitish holatlariga duch keladi",
-      "link": "https://doi.org/10.1016/j.acap.2026.103763",
-      "source": "Academic Pediatrics",
-      "sourceFull": "Academic Pediatrics",
-      "pubDate": "2026-11-22",
-      "caption": "🩺 <b>Bolali onalarning 66 foizi kamsitish holatlariga duch keladi</b>\n\nOnalar uchraydigan kamsitishlar bolalar salomatligiga va tibbiy yordam sifatiga bevosita taʼsir koʻrsatadi.\n\n📊 ECHO kohortasidagi onalar va parvarishlovchilarning 66% qismi kamsitilish (diskriminatsiya)ga uchragan.\n👥 24 558 nafar ona va parvarishlovchi Williams Everyday Discrimination Scale (WEDS) soʻrovnomasi orqali baholangan.\n🎯 Diskriminatsiya eng koʻp jins (30%), yosh (17%) va irq (16%) omillariga koʻra yuz bergani aniqlandi.\n\n💡 <b>Amaliyotga:</b> Pediatrlar bolalar salomatligini baholashda onalarning ijtimoiy-psixologik holati va kamsitilish xavflarini ham inobatga olishlari lozim.\n\n📚 <b>Manba:</b> Academic Pediatrics · 22-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1016/j.acap.2026.103763\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICNGsE_IRlMGL9gjl8_R-peruF5FqFAAJ4GmsbWM8pSFJp5nmny82gAQADAgADeQADPQQ",
-      "adminMessageId": 564,
-      "draftId": "2026-11-24-0253"
     }
   ]
 }

@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-27-2006",
-  "createdAt": "2026-12-26T20:07:27.435Z",
+  "draftId": "2026-12-28-2038",
+  "createdAt": "2026-12-27T20:38:49.574Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:42951352",
-      "title": "Cortisol under pressure: can we improve hydrocortisone stress dosing in illness, surgery and psychological stress in children with adrenal insufficiency?",
-      "titleUz": "Buyrak usti bezi yetishmovchiligida gidrokortizon dozasini oshirish muammosi",
-      "link": "https://doi.org/10.1136/archdischild-2026-331183",
-      "source": "Arch Dis Child",
-      "sourceFull": "Archives of Disease in Childhood — BMJ",
-      "pubDate": "2026-12-20",
-      "caption": "🩺 <b>Buyrak usti bezi yetishmovchiligida gidrokortizon dozasini oshirish muammosi</b>\n\nBuyrak usti bezi yetishmovchiligi (adrenal insufficiency, AI) boʻlgan bolalarda stress dozasiga oʻtish mezoni aniq emas.\n\n📌 Mavjud koʻrsatmalar dozalarni standartlashtirgan, ammo ularni oshirish uchun yetarli dalillar bazasi mavjud emas.\n⚠️ Gidrokortizonni keragidan ortiq berish ham, kam berish ham AI boʻlgan bolalar uchun birdek xavfli hisoblanadi.\n🔍 Optimal dozalash mezonlarini ishlab chiqish bo mezonlar boʻyicha pediatric tadqiqotlar hali davom etmoqda.\n\n💡 <b>Amaliyotga:</b> Hozircha amaldagi koʻrsatmalarga tayaniladi, ammo stress dozasini tayinlashda doza oshirib yuborilishi yoki yetishmovchilik xavfi yakka tartibda baholanishi kerak.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 20-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-331183\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICtGswHmRQPNlDfdR3O1-XYEZTquKfAALeLGsbmLWASUXuiPUVxrVQAQADAgADeQADPQQ",
-      "adminMessageId": 692
+      "key": "pmid:43181532",
+      "title": "Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis",
+      "titleUz": "Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi",
+      "link": "https://doi.org/10.1007/s00431-026-07716-6",
+      "source": "Eur J Pediatrics",
+      "sourceFull": "European Journal of Pediatrics",
+      "pubDate": "2026-12-14",
+      "caption": "🩺 <b>Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi</b>\n\nAstma va xushtakli nafas boʻlgan bolalarda speyser turini oʻzgartirish davolash natijalariga qanchalik taʼsir qiladi?\n\n💨 Speyserlar dizayni FEV1 koʻrsatkichida sezilarli farq qilmadi: FEV1 oʻzgarishi farqi bor-yoʻgʻi 0.71% boʻldi (95% CI -1.57–3.00).\n📊 Meta-tahlilga 1182 nafar bolani qamrab olgan 14 ta sinov kiritilib, qoʻlbola va tijorat speyserlari taqqoslandi.\n🏥 Oʻtkir xushtakli nafasli kichik yoshli bolalardagi 1 ta sinovda yuqori doza beruvchi kamera gospitalizatsiyani kamaytirdi.\n\n💡 <b>Amaliyotga:</b> Hozirgi dalillar muayyan speyser dizaynining ustunligini koʻrsatmaydi. Amaliyotda mavjud standart speyserlar va inhalatsiya texnikasiga eʼtibor qaratish kifoya qiladi.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07716-6\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICuGsxd0QWGe7Wkp8166dXn6fLzGR2AALaLWsbmLWISUz2we6P9HyXAQADAgADeQADPQQ",
+      "adminMessageId": 696
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43192813",
-      "title": "Progress, Facilitators, and Barriers to Pediatric Inpatient Social Care",
-      "titleUz": "Pediatriya stasionarlarining atigi 39 foizi ijtimoiy ehtiyojlarni umumiy skrining qiladi",
-      "link": "https://doi.org/10.1542/peds.2026-078470",
-      "source": "AAP",
-      "sourceFull": "American Academy of Pediatrics — Pediatrics",
-      "pubDate": "2026-12-16",
-      "caption": "🩺 <b>Pediatriya stasionarlarining atigi 39 foizi ijtimoiy ehtiyojlarni umumiy skrining qiladi</b>\n\nBemor bolalarning ijtimoiy muammolarini oʻz vaqtida aniqlash va yordam koʻrsatish davolash natijalariga bevosita taʼsir qiladi.\n\n🏥 AQSH pediatriya shifoxonalarining atigi 39%ida ijtimoiy ehtiyojlar umumiy skrining qilinadi va 26%ida yoʻnaltiriladi.\n📊 PRIS tarmogʻidagi 59 ta pediatriya markazining yarmi 8 ta joriy etish bosqichidan faqat 1 tasini yakunlagan.\n⚙️ Muassasalarning faqat 19 foizida skrining va yuborilgan yoʻnalishlarni monitoring qilish elektron tizimi mavjud.\n\n💡 <b>Amaliyotga:</b> Stasionarda ijtimoiy yordamni samarali yoʻlga qoʻyish uchun koʻrsatmalarning oʻzi yetarli emas, shifoxonalarga raqamli infratuzilma va ichki sarmoya zarur.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 16-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-078470\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICtWswHn-8NheJG09haVEtQcu_tXTFAALfLGsbmLWASUM3NWIq1hB_AQADAgADeQADPQQ",
-      "adminMessageId": 693
+      "key": "pmid:43181382",
+      "title": "Improving Sensitivity of Neonatal Abstinence Syndrome Case Ascertainment, 2020-2022",
+      "titleUz": "NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi",
+      "link": "https://doi.org/10.1542/hpeds.2026-009632",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
+      "pubDate": "2026-12-14",
+      "caption": "🩺 <b>NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi</b>\n\nChaqaloqlarda neonatal abstinensiya sindromini (neonatal abstinence syndrome, NAS) aniqlashda faqat ICD-10 kodlari kamlik qiladi.\n\n📊 Onaning homiladorlikdagi moddalar qabul tarixi ICD-10 kodiga qoʻshilganda, NAS aniqlanishi 92% ga yetdi.\n👥 2020–2022-yillarda AQShning 4 ta hududidagi chaqaloqlarning davlat nazorati (surveillance) maʼlumotlari tahlil qilindi.\n🔍 Odatdagi ICD-10-CM kodlari NAS holatlarining bor-yoʻgʻi 72% ini, asosiy tashxis esa 78% ini qamrab olgan.\n\n💡 <b>Amaliyotga:</b> NAS holatlarini oʻtkazib yubormaslik uchun faqat ICD-10 kodlariga tayanmay, onaning opioid va barbituratlar anamnezini ham nazorat tizimiga kiritish lozim.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009632\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICuWsxd1lwnHAYfs8i2a8nbV7vdv1tAALbLWsbmLWISaOC-dS5EiItAQADAgADeQADPQQ",
+      "adminMessageId": 697
     }
   ]
 }
