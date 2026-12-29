@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-28-2038",
-  "createdAt": "2026-12-27T20:38:49.574Z",
+  "draftId": "2026-12-29-0037",
+  "createdAt": "2026-12-29T00:39:14.745Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43181532",
-      "title": "Spacer/valved holding chamber design for bronchodilator delivery in children with asthma or wheezing: a systematic review and meta-analysis",
-      "titleUz": "Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi",
-      "link": "https://doi.org/10.1007/s00431-026-07716-6",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-12-14",
-      "caption": "🩺 <b>Speyser va klapanli kameralar dizayni bronxodilatatorlar samarasiga sezilarli taʼsir koʻrsatmadi</b>\n\nAstma va xushtakli nafas boʻlgan bolalarda speyser turini oʻzgartirish davolash natijalariga qanchalik taʼsir qiladi?\n\n💨 Speyserlar dizayni FEV1 koʻrsatkichida sezilarli farq qilmadi: FEV1 oʻzgarishi farqi bor-yoʻgʻi 0.71% boʻldi (95% CI -1.57–3.00).\n📊 Meta-tahlilga 1182 nafar bolani qamrab olgan 14 ta sinov kiritilib, qoʻlbola va tijorat speyserlari taqqoslandi.\n🏥 Oʻtkir xushtakli nafasli kichik yoshli bolalardagi 1 ta sinovda yuqori doza beruvchi kamera gospitalizatsiyani kamaytirdi.\n\n💡 <b>Amaliyotga:</b> Hozirgi dalillar muayyan speyser dizaynining ustunligini koʻrsatmaydi. Amaliyotda mavjud standart speyserlar va inhalatsiya texnikasiga eʼtibor qaratish kifoya qiladi.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07716-6\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICuGsxd0QWGe7Wkp8166dXn6fLzGR2AALaLWsbmLWISUz2we6P9HyXAQADAgADeQADPQQ",
-      "adminMessageId": 696
+      "key": "pmid:43245239",
+      "title": "Household Air Pollution and Childhood Asthma and Wheeze: A Systematic Review and Meta-Analysis.",
+      "titleUz": "Uydagi havoning ifloslanishi bolalarda bronxial astma xavfini oshiradi",
+      "link": "https://doi.org/10.1001/jamapediatrics.2026.6264",
+      "source": "JAMA Pediatrics",
+      "sourceFull": "JAMA Pediatrics",
+      "pubDate": "2026-12-28",
+      "caption": "🩺 <b>Uydagi havoning ifloslanishi bolalarda bronxial astma xavfini oshiradi</b>\n\nBolalar astmasi va xirillashi (wheeze) rivojlanishida uydagi yashirin xavf omillarining oʻrni qanchalik yuqori?\n\n🏠 Namlik va mogʻor (pOR 1,38), tamaki tutuni (pOR 1,29) va VOC lar astma xavfini ishonchli ravishda oshirishi aniqlandi.\n👥 Meta-analiz 30 mamlakatdan 4,3 milliondan ortiq bolalarni qamrab olgan 287 ta tadqiqot maʼlumotlariga asoslandi.\n🤰 Prenatal davr eng taʼsirchan oyna boʻlib, oʻgʻil bolalar va maktab yoshidagi bolalar xavfga koʻproq moyil boʻldi.\n\n💡 <b>Amaliyotga:</b> Anamnez yigʻishda prenatal davrdan boshlab uydagi namlik va tamaki tutuni taʼsirini surishtirish astma profilaktikasida muhim oʻrin tutadi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 28-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.6264\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICvGszAAHu1J53vJSmyvwcvHXs94leVAACFC9rG-kLmUlqNP6eKyM9zQEAAwIAA3kAAz0E",
+      "adminMessageId": 700
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43181382",
-      "title": "Improving Sensitivity of Neonatal Abstinence Syndrome Case Ascertainment, 2020-2022",
-      "titleUz": "NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi",
-      "link": "https://doi.org/10.1542/hpeds.2026-009632",
-      "source": "Hospital Pediatrics",
-      "sourceFull": "Hospital Pediatrics — AAP",
-      "pubDate": "2026-12-14",
-      "caption": "🩺 <b>NAS holatlarini aniqlashda faqat ICD-10 kodlariga tayanish 28% chaqaloqlarni oʻtkazib yuboradi</b>\n\nChaqaloqlarda neonatal abstinensiya sindromini (neonatal abstinence syndrome, NAS) aniqlashda faqat ICD-10 kodlari kamlik qiladi.\n\n📊 Onaning homiladorlikdagi moddalar qabul tarixi ICD-10 kodiga qoʻshilganda, NAS aniqlanishi 92% ga yetdi.\n👥 2020–2022-yillarda AQShning 4 ta hududidagi chaqaloqlarning davlat nazorati (surveillance) maʼlumotlari tahlil qilindi.\n🔍 Odatdagi ICD-10-CM kodlari NAS holatlarining bor-yoʻgʻi 72% ini, asosiy tashxis esa 78% ini qamrab olgan.\n\n💡 <b>Amaliyotga:</b> NAS holatlarini oʻtkazib yubormaslik uchun faqat ICD-10 kodlariga tayanmay, onaning opioid va barbituratlar anamnezini ham nazorat tizimiga kiritish lozim.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2026-009632\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICuWsxd1lwnHAYfs8i2a8nbV7vdv1tAALbLWsbmLWISaOC-dS5EiItAQADAgADeQADPQQ",
-      "adminMessageId": 697
+      "key": "2858228",
+      "title": "Household Air Pollution and Childhood Asthma and Wheeze",
+      "titleUz": "Uydagi mogʻor, tamaki tutuni va VOC bolalarda astma xavfini 38% gacha oshiradi",
+      "link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858228",
+      "source": "JAMA Pediatrics",
+      "sourceFull": "JAMA Pediatrics — Online First",
+      "pubDate": "Mon, 28 Dec 2026 00:00:00 GMT",
+      "caption": "🩺 <b>Uydagi mogʻor, tamaki tutuni va VOC bolalarda astma xavfini 38% gacha oshiradi</b>\n\nXonadondagi havo ifloslanishi bolalarda bronxial astma rivojlanishida eng muhim, lekin koʻp eʼtibordan chetda qoladigan omildir.\n\n🏠 Mogʻor (pOR 1.38), tamaki tutuni (pOR 1.29) va uchuvchi organik birikmalar (VOC, pOR 1.36) astma xavfini oshirdi.\n👶 4.3 mln bolani qamragan meta-analizda antenatal davr eng nozik va taʼsirchan oyna ekani aniqlandi.\n👦 Oʻgʻil bolalar va maktab yoshidagi bolalar mogʻor hamda VOC taʼsiriga nisbatan koʻproq sezgir boʻlib chiqdi.\n\n💡 <b>Amaliyotga:</b> Anamnez yigʻishda xonadondagi mogʻor, tamaki tutuni va VOC taʼsirini surishtirish hamda profilaktikani homiladorlik davridanoq boshlash zarur.\n\n📚 <b>Manba:</b> JAMA Pediatrics — Online First · 28-dekabr 2026\n🔗 <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858228\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICvWszATL0NTmhmDJFLnLX7h470X_CAAIVL2sb6QuZScsx4VP0oGfMAQADAgADeQADPQQ",
+      "adminMessageId": 701
     }
   ]
 }
