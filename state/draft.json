@@ -1,35 +1,35 @@
 {
-  "draftId": "2026-12-29-0037",
-  "createdAt": "2026-12-29T00:39:14.745Z",
+  "draftId": "2026-12-30-2211",
+  "createdAt": "2026-12-29T22:14:34.338Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43245239",
-      "title": "Household Air Pollution and Childhood Asthma and Wheeze: A Systematic Review and Meta-Analysis.",
-      "titleUz": "Uydagi havoning ifloslanishi bolalarda bronxial astma xavfini oshiradi",
-      "link": "https://doi.org/10.1001/jamapediatrics.2026.6264",
-      "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics",
-      "pubDate": "2026-12-28",
-      "caption": "🩺 <b>Uydagi havoning ifloslanishi bolalarda bronxial astma xavfini oshiradi</b>\n\nBolalar astmasi va xirillashi (wheeze) rivojlanishida uydagi yashirin xavf omillarining oʻrni qanchalik yuqori?\n\n🏠 Namlik va mogʻor (pOR 1,38), tamaki tutuni (pOR 1,29) va VOC lar astma xavfini ishonchli ravishda oshirishi aniqlandi.\n👥 Meta-analiz 30 mamlakatdan 4,3 milliondan ortiq bolalarni qamrab olgan 287 ta tadqiqot maʼlumotlariga asoslandi.\n🤰 Prenatal davr eng taʼsirchan oyna boʻlib, oʻgʻil bolalar va maktab yoshidagi bolalar xavfga koʻproq moyil boʻldi.\n\n💡 <b>Amaliyotga:</b> Anamnez yigʻishda prenatal davrdan boshlab uydagi namlik va tamaki tutuni taʼsirini surishtirish astma profilaktikasida muhim oʻrin tutadi.\n\n📚 <b>Manba:</b> JAMA Pediatrics · 28-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1001/jamapediatrics.2026.6264\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICvGszAAHu1J53vJSmyvwcvHXs94leVAACFC9rG-kLmUlqNP6eKyM9zQEAAwIAA3kAAz0E",
-      "adminMessageId": 700
+      "key": "pmid:43241964",
+      "title": "Comparison of bedside screening and organ dysfunction scores in children with community acquired sepsis",
+      "titleUz": "Bolalardagi sepsisda oʻlim xavfini baholash: Phoenix va pSOFA mezonlari",
+      "link": "https://doi.org/10.1136/archdischild-2026-331605",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-25",
+      "caption": "🩺 <b>Bolalardagi sepsisda oʻlim xavfini baholash: Phoenix va pSOFA mezonlari</b>\n\nSepsis shubhasi boʻlgan bolalarda toʻgʻri skoring tizimini tanlash intensiv terapiya oʻz vaqtida boshlanishini taʼminlaydi.\n\n📊 Aʼzo disfunksiyasi shkalalari oʻlimni aniqroq bashorat qildi: pSOFA uchun AUROC 0.75, Phoenix uchun 0.73 boʻldi.\n👥 6232 nafar bemor bolada oʻlim koʻrsatkichi SIRS mezonida 1.3%, Phoenix mezonida esa 12.2% boʻldi.\n🔍 Yotoq yonidagi skrining kengroq populyatsiyani qamrab oladi, lekin oʻlim xavfini bashorat qilishda aniqligi pastroq.\n\n💡 <b>Amaliyotga:</b> Bolalarda sepsisni erta aniqlash uchun skrining testlaridan, oʻlim xavfini baholash uchun esa pSOFA yoki Phoenix mezonlaridan birgalikda foydalaning.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 25-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-331605\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICwGs0MKHj3pyrFHxNJi3NxxPBSkqGAALqKGsbDdWgSUprj4LJ1ZkxAQADAgADeQADPQQ",
+      "adminMessageId": 704
     },
     {
       "index": 1,
       "label": "B",
-      "key": "2858228",
-      "title": "Household Air Pollution and Childhood Asthma and Wheeze",
-      "titleUz": "Uydagi mogʻor, tamaki tutuni va VOC bolalarda astma xavfini 38% gacha oshiradi",
-      "link": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858228",
-      "source": "JAMA Pediatrics",
-      "sourceFull": "JAMA Pediatrics — Online First",
-      "pubDate": "Mon, 28 Dec 2026 00:00:00 GMT",
-      "caption": "🩺 <b>Uydagi mogʻor, tamaki tutuni va VOC bolalarda astma xavfini 38% gacha oshiradi</b>\n\nXonadondagi havo ifloslanishi bolalarda bronxial astma rivojlanishida eng muhim, lekin koʻp eʼtibordan chetda qoladigan omildir.\n\n🏠 Mogʻor (pOR 1.38), tamaki tutuni (pOR 1.29) va uchuvchi organik birikmalar (VOC, pOR 1.36) astma xavfini oshirdi.\n👶 4.3 mln bolani qamragan meta-analizda antenatal davr eng nozik va taʼsirchan oyna ekani aniqlandi.\n👦 Oʻgʻil bolalar va maktab yoshidagi bolalar mogʻor hamda VOC taʼsiriga nisbatan koʻproq sezgir boʻlib chiqdi.\n\n💡 <b>Amaliyotga:</b> Anamnez yigʻishda xonadondagi mogʻor, tamaki tutuni va VOC taʼsirini surishtirish hamda profilaktikani homiladorlik davridanoq boshlash zarur.\n\n📚 <b>Manba:</b> JAMA Pediatrics — Online First · 28-dekabr 2026\n🔗 <a href=\"https://jamanetwork.com/journals/jamapediatrics/fullarticle/2858228\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICvWszATL0NTmhmDJFLnLX7h470X_CAAIVL2sb6QuZScsx4VP0oGfMAQADAgADeQADPQQ",
-      "adminMessageId": 701
+      "key": "pmid:43241966",
+      "title": "Agreement between monthly questionnaires and medical records in identifying preschool wheeze attacks: an observational study",
+      "titleUz": "Maktabgacha yoshdagi bolalarda wheeze xurujlarini kuzatishda soʻrovnomalarning oʻzi yetarli emas",
+      "link": "https://doi.org/10.1136/archdischild-2026-330948",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-25",
+      "caption": "🩺 <b>Maktabgacha yoshdagi bolalarda wheeze xurujlarini kuzatishda soʻrovnomalarning oʻzi yetarli emas</b>\n\nOta-onalar toʻldiradigan oylik soʻrovnomalarga alohida tayanish bolalardagi xurujlar va dori qabulini toʻliq koʻrsatmaydi.\n\n📊 Oylik soʻrovnomalar xurujlarning 83.8% ini aniqladi, lekin OCS talab etgan epizodlarning 29.8% ini oʻtkazib yubordi.\n👶 Kamida 1 marta wheeze xurujini oʻtkazgan 95 nafar maktabgacha yoshdagi bola 12 oy davomida uch usulda kuzatildi.\n📉 Faqat 18 ta oila barcha 12 ta soʻrovnomani toʻliq toʻldirdi, qolganlar esa oʻrtacha 5 tasini oʻtkazib yubordi.\n\n💡 <b>Amaliyotga:</b> Aniq xurujlar chastotasini baholashda faqat soʻrovnoma yetarli emas. Toʻliq maʼlumot uchun tibbiy kartalarni ham koʻrib chiqish tavsiya etiladi.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 25-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330948\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICwWs0MMowJjT97pUXXesrHY4uxjHuAALsKGsbDdWgSXCXAkjaYBlcAQADAgADeQADPQQ",
+      "adminMessageId": 705
     }
   ]
 }

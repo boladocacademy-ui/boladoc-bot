@@ -3,6 +3,36 @@
     {
       "index": 0,
       "label": "A",
+      "key": "pmid:43241964",
+      "title": "Comparison of bedside screening and organ dysfunction scores in children with community acquired sepsis",
+      "titleUz": "Bolalardagi sepsisda oʻlim xavfini baholash: Phoenix va pSOFA mezonlari",
+      "link": "https://doi.org/10.1136/archdischild-2026-331605",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-25",
+      "caption": "🩺 <b>Bolalardagi sepsisda oʻlim xavfini baholash: Phoenix va pSOFA mezonlari</b>\n\nSepsis shubhasi boʻlgan bolalarda toʻgʻri skoring tizimini tanlash intensiv terapiya oʻz vaqtida boshlanishini taʼminlaydi.\n\n📊 Aʼzo disfunksiyasi shkalalari oʻlimni aniqroq bashorat qildi: pSOFA uchun AUROC 0.75, Phoenix uchun 0.73 boʻldi.\n👥 6232 nafar bemor bolada oʻlim koʻrsatkichi SIRS mezonida 1.3%, Phoenix mezonida esa 12.2% boʻldi.\n🔍 Yotoq yonidagi skrining kengroq populyatsiyani qamrab oladi, lekin oʻlim xavfini bashorat qilishda aniqligi pastroq.\n\n💡 <b>Amaliyotga:</b> Bolalarda sepsisni erta aniqlash uchun skrining testlaridan, oʻlim xavfini baholash uchun esa pSOFA yoki Phoenix mezonlaridan birgalikda foydalaning.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 25-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-331605\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICwGs0MKHj3pyrFHxNJi3NxxPBSkqGAALqKGsbDdWgSUprj4LJ1ZkxAQADAgADeQADPQQ",
+      "adminMessageId": 704,
+      "draftId": "2026-12-30-2211"
+    },
+    {
+      "index": 1,
+      "label": "B",
+      "key": "pmid:43241966",
+      "title": "Agreement between monthly questionnaires and medical records in identifying preschool wheeze attacks: an observational study",
+      "titleUz": "Maktabgacha yoshdagi bolalarda wheeze xurujlarini kuzatishda soʻrovnomalarning oʻzi yetarli emas",
+      "link": "https://doi.org/10.1136/archdischild-2026-330948",
+      "source": "Arch Dis Child",
+      "sourceFull": "Archives of Disease in Childhood — BMJ",
+      "pubDate": "2026-12-25",
+      "caption": "🩺 <b>Maktabgacha yoshdagi bolalarda wheeze xurujlarini kuzatishda soʻrovnomalarning oʻzi yetarli emas</b>\n\nOta-onalar toʻldiradigan oylik soʻrovnomalarga alohida tayanish bolalardagi xurujlar va dori qabulini toʻliq koʻrsatmaydi.\n\n📊 Oylik soʻrovnomalar xurujlarning 83.8% ini aniqladi, lekin OCS talab etgan epizodlarning 29.8% ini oʻtkazib yubordi.\n👶 Kamida 1 marta wheeze xurujini oʻtkazgan 95 nafar maktabgacha yoshdagi bola 12 oy davomida uch usulda kuzatildi.\n📉 Faqat 18 ta oila barcha 12 ta soʻrovnomani toʻliq toʻldirdi, qolganlar esa oʻrtacha 5 tasini oʻtkazib yubordi.\n\n💡 <b>Amaliyotga:</b> Aniq xurujlar chastotasini baholashda faqat soʻrovnoma yetarli emas. Toʻliq maʼlumot uchun tibbiy kartalarni ham koʻrib chiqish tavsiya etiladi.\n\n📚 <b>Manba:</b> Archives of Disease in Childhood — BMJ · 25-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1136/archdischild-2026-330948\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICwWs0MMowJjT97pUXXesrHY4uxjHuAALsKGsbDdWgSXCXAkjaYBlcAQADAgADeQADPQQ",
+      "adminMessageId": 705,
+      "draftId": "2026-12-30-2211"
+    },
+    {
+      "index": 0,
+      "label": "A",
       "key": "pmid:43245239",
       "title": "Household Air Pollution and Childhood Asthma and Wheeze: A Systematic Review and Meta-Analysis.",
       "titleUz": "Uydagi havoning ifloslanishi bolalarda bronxial astma xavfini oshiradi",
@@ -869,36 +899,6 @@
       "fileId": "AgACAgIAAxkDAAICRmsKGg4lb5FyYRb9SzLiB4_noplSAAL0J2sbs8hQSJIDy-t1MNCbAQADAgADeQADPQQ",
       "adminMessageId": 582,
       "draftId": "2026-11-28-0001"
-    },
-    {
-      "index": 0,
-      "label": "A",
-      "key": "pmid:43076945",
-      "title": "Prevalence, etiology, and trajectory of anemia in pediatric inflammatory bowel disease: a systematic review and meta-analysis",
-      "titleUz": "Pediatrik IBD tashxisida bolalarning 61.7 foizida anemiya kuzatiladi",
-      "link": "https://doi.org/10.1007/s00431-026-07640-9",
-      "source": "Eur J Pediatrics",
-      "sourceFull": "European Journal of Pediatrics",
-      "pubDate": "2026-11-24",
-      "caption": "🩺 <b>Pediatrik IBD tashxisida bolalarning 61.7 foizida anemiya kuzatiladi</b>\n\nPediatrik yalligʻlanishli ichak kasalligida (IBD) anemiyani notoʻgʻri mezonlar bilan baholash jiddiy gipodiagnostikaga olib keladi.\n\n📊 IBD tashxisi qoʻyilgan bolalarning 61.7% ida anemiya uchraydi, ularning 78.0% ida temir tanqisligi yetakchilik qiladi.\n👥 Metatahlil 15 994 nafar bolani qamrab oldi: yoshga mos JSST (WHO) mezonlari boʻyicha anemiya chastotasi 60.8% boʻldi.\n📉 Kasallik aktiv davrida anemiya 74.8% bolada uchrab, 1 yildan soʻng bu koʻrsatkich 37.0% gacha pasaydi.\n\n💡 <b>Amaliyotga:</b> Pediatrik IBD bor bolalarda anemiyani aniqlashda standart emas, aynan JSSTning yosh va jinsga mos mezonlaridan foydalanish zarur.\n\n📚 <b>Manba:</b> European Journal of Pediatrics · 24-noyabr 2026\n🔗 <a href=\"https://doi.org/10.1007/s00431-026-07640-9\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICQWsI0LAumhPRIuwb3IxIKGCtywT_AAIQK2sbbP5JSBATKMylN6SfAQADAgADeQADPQQ",
-      "adminMessageId": 577,
-      "draftId": "2026-11-27-0033"
-    },
-    {
-      "index": 1,
-      "label": "B",
-      "key": "pmid:43084440",
-      "title": "Differences Between Urban and Rural Counties in Pregnancy-Related Deaths - United States, 2015-2024",
-      "titleUz": "Qishloq hududlarida homiladorlik bilan bogʻliq oʻlim koʻrsatkichi shahardagidan yuqori",
-      "link": "https://doi.org/10.15585/mmwr.mm7546a1",
-      "source": "CDC MMWR",
-      "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
-      "pubDate": "2026-11-26",
-      "caption": "🩺 <b>Qishloq hududlarida homiladorlik bilan bogʻliq oʻlim koʻrsatkichi shahardagidan yuqori</b>\n\nHomilador ayollar oʻlimining asosiy sabablari har ikkala hududda bir xil boʻlsa-da, qishloqda umumiy xavf yuqoriroq.\n\n📊 Qishloq tumanlaridagi ayollarda homiladorlik bilan bogʻliq oʻlim koʻrsatkichi (PRMR) shahar aholisidan yuqori boʻldi.\n👥 CDC bazasidagi 2015-2024 yillarda yuz bergan 7 357 ta homiladorlik bilan bogʻliq oʻlim holatlari tahlil qilindi.\n🫀 Yurak-qon tomir kasalliklari (kardiomiopatiya ham) va sepsis barcha hududlarda oʻlimning asosiy sababi boʻldi.\n\n💡 <b>Amaliyotga:</b> Qishloq joylarda homiladorlarni akusherlik, kardiologik va ixtisoslashgan tibbiy yordam bilan oʻz vaqtida taʼminlashga alohida eʼtibor qaratish lozim.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 26-noyabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7546a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICQmsI0Yi-i_htcVCm-XDjJMj1GyM5AAISK2sbbP5JSNunOtqx4B6_AQADAgADeQADPQQ",
-      "adminMessageId": 578,
-      "draftId": "2026-11-27-0033"
     }
   ]
 }
