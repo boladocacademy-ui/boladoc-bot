@@ -1,35 +1,35 @@
 {
-  "draftId": "2027-01-01-2151",
-  "createdAt": "2026-12-31T21:57:55.965Z",
+  "draftId": "2027-01-02-2213",
+  "createdAt": "2027-01-01T22:15:15.313Z",
   "status": "pending",
   "options": [
     {
       "index": 0,
       "label": "A",
-      "key": "pmid:43253319",
-      "title": "Emergency Department Visits Related to Anxiety and Depression - United States, 2022-2025",
-      "titleUz": "Depressiya sabab shoshilinch boʻlimga murojaatlar eng koʻp 12–15 yoshli oʻsmirlarda uchramoqda",
-      "link": "https://doi.org/10.15585/mmwr.mm7550a2",
+      "key": "pmid:43253298",
+      "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters - Washington, 2020-2025",
+      "titleUz": "E-skuter va e-bayklar shikastlanishi: EMS chaqiruvlari har yili 60% gacha oshmoqda",
+      "link": "https://doi.org/10.15585/mmwr.mm7550a1",
       "source": "CDC MMWR",
       "sourceFull": "CDC — Morbidity and Mortality Weekly Report",
       "pubDate": "2026-12-31",
-      "caption": "🩺 <b>Depressiya sabab shoshilinch boʻlimga murojaatlar eng koʻp 12–15 yoshli oʻsmirlarda uchramoqda</b>\n\nShoshilinch yordamga kelayotgan oʻsmirlar va keksalar orasida ogʻir depressiya hamda xavotir belgilari hanuz yuqori saqlanmoqda.\n\n📉 Depressiya boʻyicha murojaatlar 12–15 yoshli oʻsmirlarda (har 100 mingga 2417–3512 ta) eng yuqori koʻrsatkichni berdi.\n📊 CDC monitoringi 2022–2025 yillardagi shoshilinch yordam boʻlimlari (emergency department, ED) murojaatlarini jamladi.\n⚠️ 75 yoshdan oshgan keksa bemorlarda har ikki holat keskin oshgan, erkaklarda esa xavotir oʻsishi yuqoriroq (VR=1.04).\n\n💡 <b>Amaliyotga:</b> Pediatrik va geriatrik qabulda somatik belgilar ortidagi depressiya hamda xavotir buzilishlarini eʼtibordan chetda qoldirmaslik va erta profilaktikani kuchaytirish zarur.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 31-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7550a2\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICyWs2zrZcdENQZgwkpDwTKnYe0GcsAAKBJ2sb1ba4SZ0-IO88C5YPAQADAgADeQADPQQ",
-      "adminMessageId": 713
+      "caption": "🩺 <b>E-skuter va e-bayklar shikastlanishi: EMS chaqiruvlari har yili 60% gacha oshmoqda</b>\n\nElektr skuter va velosipedlar koʻpaygani sari tez yordam va travmatologiya boʻlimlariga tushayotgan bemorlar soni keskin ortmoqda.\n\n📈 E-bayk (61.3%) va e-skuter (46.7%) boʻyicha EMS chaqiruvlarining yillik ulushi sezilarli darajada oshgan (p&lt;0.05).\n📊 2020-2025 yillarda e-skuter tufayli 2 763 ta va e-bayk sababli 1 842 ta shoshilinch tibbiy yordam chaqiruvi boʻlgan.\n⛑️ E-skuter haydovchi bemorlarda shlem kiyish kam (18.2%) va alkogol testi musbat chiqishi yuqori (19.1%) boʻlgan.\n\n💡 <b>Amaliyotga:</b> Travma bilan kelgan bemorlarda mikromobillik vositasi turi, shlem mavjudligi hamda alkogol mastligi xavfini baholash muhim.\n\n📚 <b>Manba:</b> CDC — Morbidity and Mortality Weekly Report · 31-dekabr 2026\n🔗 <a href=\"https://doi.org/10.15585/mmwr.mm7550a1\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICzms4JUfxdQUxJMq9kesbYdTB8zCdAAJgLGsbZtfBSbffyaocFpguAQADAgADeQADPQQ",
+      "adminMessageId": 718
     },
     {
       "index": 1,
       "label": "B",
-      "key": "pmid:43181380",
-      "title": "Addressing Inequities in Pediatric Surgical Care and Outcomes for Indigenous Children, Adolescents and Families: Policy Statement",
-      "titleUz": "Mahalliy tub aholi bolalarida jarrohlik yordami tengsizligi: AAP bayonoti",
-      "link": "https://doi.org/10.1542/peds.2026-079661",
-      "source": "AAP",
-      "sourceFull": "American Academy of Pediatrics — Pediatrics",
+      "key": "pmid:43181381",
+      "title": "Concentration of Hospital Days Among Children With Additional Health, Social, or Education Needs",
+      "titleUz": "Bolalarda kasalxona kunlarining 67 foizi atigi 25 foiz bemorlarga toʻgʻri keldi",
+      "link": "https://doi.org/10.1542/hpeds.2025-009173",
+      "source": "Hospital Pediatrics",
+      "sourceFull": "Hospital Pediatrics — AAP",
       "pubDate": "2026-12-14",
-      "caption": "🩺 <b>Mahalliy tub aholi bolalarida jarrohlik yordami tengsizligi: AAP bayonoti</b>\n\nBemorning etnik va ijtimoiy kelib chiqishi jarrohlik amaliyoti natijalariga toʻgʻridan-toʻgʻri taʼsir qiladi.\n\n⚠️ Tarixiy diskriminatsiya tufayli tub aholi bolalarida jarrohlik kasalliklari koʻp va asoratlar xavfi yuqori boʻlib qolmoqda.\n📍 Shimoliy Amerika mahalliy tub aholi (Indigenous) bolalari va oʻsmirlariga jarrohlik yordami koʻrsatish tahlil qilindi.\n🛠 AAP bolalar jarrohlari va shifoxonalarga tibbiy tengsizliklarni bartaraf etish boʻyicha amaliy tavsiyalar berdi.\n\n💡 <b>Amaliyotga:</b> Bolalar jarrohlari bemorning ijtimoiy-madaniy toʻsiqlarini inobatga olishi va davolanish imkoniyatlarini tenglashtirishi lozim.\n\n📚 <b>Manba:</b> American Academy of Pediatrics — Pediatrics · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/peds.2026-079661\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
-      "fileId": "AgACAgIAAxkDAAICy2s2z-MtelR3P_bpqWBxt_X1By3CAAKJJ2sb1ba4SX5pgy9-X7LdAQADAgADeQADPQQ",
-      "adminMessageId": 715
+      "caption": "🩺 <b>Bolalarda kasalxona kunlarining 67 foizi atigi 25 foiz bemorlarga toʻgʻri keldi</b>\n\nKasalxonada eng koʻp yotadigan bolalarning xavf guruhini ularning 1 yoshidayoq aniqlash mumkin.\n\n📊 18 yoshgacha barcha kasalxona kunlarining 67,1% qismini top-25% bolalar guruhi egalladi.\n🏥 Kunlarning 57 foizi surunkali kasalligi (CHC) va ijtimoiy/taʼlimiy ehtiyoji (SEND/SC) bor bolalarga toʻgʻri keldi.\n📉 18 yoshda eng koʻp yotgan top-10% bolalarning yarmidan koʻpi 1 yoshida ham shu guruhda boʻlgan (n=480 864).\n\n💡 <b>Amaliyotga:</b> Stasionar yuklamasini kamaytirish uchun surunkali xastaligi va ijtimoiy ehtiyoji bor chaqaloqlarga 1 yoshgacha kompleks yordam koʻrsatish zarur.\n\n📚 <b>Manba:</b> Hospital Pediatrics — AAP · 14-dekabr 2026\n🔗 <a href=\"https://doi.org/10.1542/hpeds.2025-009173\">Original maqolani o‘qish</a>\n\n\n\n📞 +998908161498\n\n😎 @Boladoc_uz\n\n😎 <a href=\"https://www.instagram.com/boladoc_uz\">Instagram</a>",
+      "fileId": "AgACAgIAAxkDAAICz2s4JXMfQTQvZYkopqWKdq-Q8_GBAAJhLGsbZtfBSQI40_GTby58AQADAgADeQADPQQ",
+      "adminMessageId": 719
     }
   ]
 }
